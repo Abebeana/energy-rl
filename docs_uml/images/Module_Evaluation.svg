@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1236px" preserveAspectRatio="none" style="width:796px;height:1236px;" version="1.1" viewBox="0 0 796 1236" width="796px" zoomAndPan="magnify"><defs><filter height="300%" id="f1aaxhacvlat4h" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="262" x="282.5" y="11.2559">Evaluation Module - LSTM-Aware Policy Testing</text><!--MD5=[5324e6e301db0305fe6a8c063fcee2ee]
+cluster eval--><rect fill="#DDA0DD" filter="url(#f1aaxhacvlat4h)" height="1187.5" style="stroke: #000000; stroke-width: 1.5;" width="355" x="22" y="38.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="107" x="146" y="51.5547">evaluate_policy.py</text><!--MD5=[5e5bbfb311fe3c8084c96f0d8b4f6912]
+cluster load--><rect fill="#DDA0DD" filter="url(#f1aaxhacvlat4h)" height="184" style="stroke: #000000; stroke-width: 1.5;" width="291" x="54" y="86.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="121" x="139" y="99.5547">load_trained_model()</text><!--MD5=[d8cb223f479215e833e95c478c289ad5]
+cluster ep--><rect fill="#DDA0DD" filter="url(#f1aaxhacvlat4h)" height="281" style="stroke: #000000; stroke-width: 1.5;" width="257" x="88" y="333.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="109" x="162" y="346.5547">evaluate_episode()</text><!--MD5=[73372e1614ca5de955321ff74365eabf]
+cluster policy--><rect fill="#DDA0DD" filter="url(#f1aaxhacvlat4h)" height="212" style="stroke: #000000; stroke-width: 1.5;" width="234" x="100" y="677.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="98" x="168" y="690.5547">evaluate_policy()</text><!--MD5=[eacd8d255722bbf19923e62546ada35b]
+cluster baseline--><rect fill="#DDA0DD" filter="url(#f1aaxhacvlat4h)" height="230" style="stroke: #000000; stroke-width: 1.5;" width="241" x="100" y="963.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="144" x="148.5" y="977.0547">compare_with_baseline()</text><!--MD5=[5063e4f83bceb2e2519cbf71bd38c24e]
+cluster metrics--><rect fill="#90EE90" filter="url(#f1aaxhacvlat4h)" height="253" style="stroke: #000000; stroke-width: 1.5;" width="376" x="409" y="952.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="131" x="531.5" y="965.5547">Metrics Reconstructed</text><!--MD5=[ab69b6411af46d9278ba47ec6a2c71bc]
+cluster lstm_flow--><rect fill="#ADD8E6" filter="url(#f1aaxhacvlat4h)" height="192" style="stroke: #000000; stroke-width: 1.5;" width="261" x="409" y="687.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="94" x="492.5" y="700.5547">LSTM State Flow</text><path d="M97,126.2988 L97,246.6895 L321,246.6895 L321,136.2988 L311,126.2988 L97,126.2988 " fill="#FBFB77" filter="url(#f1aaxhacvlat4h)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M311,126.2988 L311,136.2988 L321,136.2988 L311,126.2988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="83" x="103" y="142.5547">1. Initialize Ray</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="130" x="103" y="156.3535">2. Register environment</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="139" x="103" y="170.1523">3. PPO.from_checkpoint()</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="203" x="103" y="183.9512">4. Returns algo with LSTM RLModule</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="106" y="197.75"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="114" x="103" y="211.5488">Uses New API Stack:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="136" x="103" y="225.3477">• SingleAgentEnvRunner</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="153" x="103" y="239.1465">• RLModule with LSTM state</text><path d="M131.5,373.2988 L131.5,590.2813 L320.5,590.2813 L320.5,383.2988 L310.5,373.2988 L131.5,373.2988 " fill="#FBFB77" filter="url(#f1aaxhacvlat4h)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M310.5,373.2988 L310.5,383.2988 L320.5,383.2988 L310.5,373.2988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="134" x="137.5" y="389.5547">LSTM-Aware Inference:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="140.5" y="403.3535"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="145" x="137.5" y="417.1523">Uses env_runner.sample()</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="153" x="137.5" y="430.9512">(handles LSTM hidden state</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="79" x="137.5" y="444.75">automatically!)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="140.5" y="458.5488"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="168" x="137.5" y="472.3477">Why not manual forward pass?</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="152" x="137.5" y="486.1465">→ LSTM needs state_in dict</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="152" x="137.5" y="499.9453">→ Complex tensor handling</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="144" x="137.5" y="513.7441">→ env_runner does it right</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="140.5" y="527.543"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="120" x="137.5" y="541.3418">Extracts from episode:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="77" x="137.5" y="555.1406">• observations</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="51" x="137.5" y="568.9395">• rewards</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="137.5" y="582.7383">• actions</text><path d="M143.5,717.2988 L143.5,865.2871 L310.5,865.2871 L310.5,727.2988 L300.5,717.2988 L143.5,717.2988 " fill="#FBFB77" filter="url(#f1aaxhacvlat4h)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M300.5,717.2988 L300.5,727.2988 L310.5,727.2988 L300.5,717.2988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="146" x="149.5" y="733.5547">Run 10 complete episodes</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="84" x="149.5" y="747.3535">(48 steps each)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="152.5" y="761.1523"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="55" x="149.5" y="774.9512">Calculate:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="123" x="149.5" y="788.75">• Mean reward: -22 ± 8</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="94" x="149.5" y="802.5488">• Min/Max reward</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="4" x="149.5" y="816.3477">•</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="120" x="156.5" y="816.3477">Grid reduction: ~54%</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="152.5" y="830.1465"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="86" x="149.5" y="843.9453">Save metrics to:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="132" x="149.5" y="857.7441">figures/eval_metrics.npy</text><path d="M143.5,1003.7988 L143.5,1169.5859 L316.5,1169.5859 L316.5,1013.7988 L306.5,1003.7988 L143.5,1003.7988 " fill="#FBFB77" filter="url(#f1aaxhacvlat4h)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M306.5,1003.7988 L306.5,1013.7988 L316.5,1013.7988 L306.5,1003.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="144" x="149.5" y="1020.0547">Compare trained agent vs:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="152.5" y="1033.8535"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="35" x="152.5" y="1049.6523">Policy</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="73" x="225.5" y="1049.6523">Mean Return</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="149.5" y="1063.4512">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="12" x="153.5" y="1063.4512">---</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="222.5" y="1063.4512">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="226.5" y="1063.4512">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="12" x="230.5" y="1063.4512">---</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="67" x="152.5" y="1077.25">LSTM Agent</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="18" x="225.5" y="1077.25">-22</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="47" x="152.5" y="1091.0488">Random</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="18" x="225.5" y="1091.0488">-28</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="20" x="152.5" y="1104.8477">Idle</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="18" x="225.5" y="1104.8477">-16</text><line style="stroke: #000000; stroke-width: 1.0;" x1="149.5" x2="301.5" y1="1038.3965" y2="1038.3965"/><line style="stroke: #000000; stroke-width: 1.0;" x1="149.5" x2="301.5" y1="1052.1953" y2="1052.1953"/><line style="stroke: #000000; stroke-width: 1.0;" x1="149.5" x2="301.5" y1="1065.9941" y2="1065.9941"/><line style="stroke: #000000; stroke-width: 1.0;" x1="149.5" x2="301.5" y1="1079.793" y2="1079.793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="149.5" x2="301.5" y1="1093.5918" y2="1093.5918"/><line style="stroke: #000000; stroke-width: 1.0;" x1="149.5" x2="301.5" y1="1107.3906" y2="1107.3906"/><line style="stroke: #000000; stroke-width: 1.0;" x1="149.5" x2="149.5" y1="1038.3965" y2="1107.3906"/><line style="stroke: #000000; stroke-width: 1.0;" x1="222.5" x2="222.5" y1="1038.3965" y2="1107.3906"/><line style="stroke: #000000; stroke-width: 1.0;" x1="301.5" x2="301.5" y1="1038.3965" y2="1107.3906"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="152.5" y="1120.6465"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="113" x="149.5" y="1134.4453">Agent beats random!</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="129" x="149.5" y="1148.2441">(Idle can be competitive</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="128" x="149.5" y="1162.043">when renewables high)</text><path d="M452.5,992.2988 L452.5,1181.6836 L761.5,1181.6836 L761.5,1002.2988 L751.5,992.2988 L452.5,992.2988 " fill="#FBFB77" filter="url(#f1aaxhacvlat4h)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M751.5,992.2988 L751.5,1002.2988 L761.5,1002.2988 L751.5,992.2988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="154" x="458.5" y="1008.5547">From Episode Observations:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="288" x="458.5" y="1022.3535">┌──────────────────────────────┐</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="165" x="458.5" y="1036.1523">│ rewards[] - from episode     │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="132" x="458.5" y="1049.9512">│ soc[] - obs[:,4]             │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="165" x="458.5" y="1063.75">│ demand[] - obs[:,1] × 500    │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="150" x="458.5" y="1077.5488">│ solar[] - obs[:,2] × 500     │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="152" x="458.5" y="1091.3477">│ wind[] - obs[:,3] × 500      │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="142" x="458.5" y="1105.1465">│ grid[] - estimated           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="160" x="458.5" y="1118.9453">│ actions[] - from episode     │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="172" x="458.5" y="1132.7441">│ battery_power[] - estimated  │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="288" x="458.5" y="1146.543">└──────────────────────────────┘</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="461.5" y="1160.3418"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="123" x="458.5" y="1174.1406">Saved for visualization</text><path d="M452.5,727.2988 L452.5,855.6895 L645.5,855.6895 L645.5,737.2988 L635.5,727.2988 L452.5,727.2988 " fill="#FBFB77" filter="url(#f1aaxhacvlat4h)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M635.5,727.2988 L635.5,737.2988 L645.5,737.2988 L635.5,727.2988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="157" x="458.5" y="743.5547">During env_runner.sample():</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="461.5" y="757.3535"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="108" x="458.5" y="771.1523">Step 1: h₀,c₀ = zeros</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="172" x="458.5" y="784.9512">Step 2: h₁,c₁ = LSTM(obs₁, h₀,c₀)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="172" x="458.5" y="798.75">Step 3: h₂,c₂ = LSTM(obs₂, h₁,c₁)</text><line style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 1.0,2.0;" x1="453.5" x2="644.5" y1="801.293" y2="801.293"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="157" x="458.5" y="816.5488">Step 48: h₄₇,c₄₇ → final action</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="461.5" y="830.3477"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="139" x="458.5" y="844.1465">State managed internally!</text><!--MD5=[68f33bc24ca2dd5d40b12397e519ead4]
+link load to ep--><path d="M71.7644,271.5575 C71.884,272.5898 72.0041,273.6271 72.1248,274.6693 C72.3663,276.7536 72.6099,278.8572 72.8555,280.9778 C74.8205,297.943 76.9122,316.0016 79.0038,334.0601 C81.0953,352.1185 83.1868,370.1767 85.1515,387.1409 C86.1339,395.623 87.0845,403.8316 87.9876,411.63 " fill="none" id="load-&gt;ep" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="87.9876,411.63,90.9257,402.2296,87.4124,406.6632,82.9788,403.1499,87.9876,411.63" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="67" x="77" y="306.5547">loads model</text><!--MD5=[5fa5a1088c7bcd77ca52868396804f75]
+link ep to policy--><path d="M101.1753,615.3398 C101.2669,617.6846 101.3586,620.0362 101.4506,622.3921 C101.6345,627.1041 101.8191,631.834 102.0038,636.5638 C102.373,646.0235 102.7422,655.4831 103.1058,664.7994 C103.1967,667.1285 103.2872,669.4486 103.3773,671.7575 C103.4224,672.912 103.4673,674.0636 103.5121,675.2122 C103.5346,675.7865 103.5569,676.36 103.5793,676.9327 " fill="none" id="ep-&gt;policy" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="103.5793,676.9327,107.2253,667.7836,103.3843,671.9365,99.2314,668.0956,103.5793,676.9327" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="77" x="104" y="650.5547">runs episodes</text><!--MD5=[d223e6015e8a5123341a164fe3ac72f7]
+link policy to baseline--><path d="M108,890.7772 C108,891.3135 108,891.8507 108,892.3889 C108,894.5416 108,896.7092 108,898.8896 C108,903.2505 108,907.6627 108,912.109 C108,921.0016 108,930.0309 108,939.0601 C108,943.5747 108,948.0893 108,952.5868 C108,954.8355 108,957.08 108,959.318 C108,960.4371 108,961.5545 108,962.6701 C108,962.9489 108,963.2277 108,963.5064 " fill="none" id="policy-&gt;baseline" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="108,963.5064,112,954.5064,108,958.5064,104,954.5064,108,963.5064" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="54" x="109" y="925.5547">compares</text><!--MD5=[d1aa8f0880d97c8bf30f376f76f6913d]
+link policy to metrics--><path d="M116.2437,889.4573 C116.427,889.7995 116.6129,890.1401 116.8014,890.4791 C119.8178,895.9037 123.5075,900.9176 128,905.2988 C132.12,909.3188 328.26,933.0288 333,936.2988 C363.865,957.6188 384.695,994.1688 397.8913,1025.7913 C401.1903,1033.697 404.0123,1041.2946 406.3946,1048.2693 C406.9902,1050.013 407.5583,1051.7178 408.0996,1053.3787 C408.3702,1054.2091 408.6341,1055.0286 408.8913,1055.8365 " fill="none" id="policy-&gt;metrics" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="408.8913,1055.8365,409.9722,1046.0471,407.3743,1051.0722,402.3493,1048.4743,408.8913,1055.8365" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="32" x="283" y="925.5547">saves</text><!--MD5=[3b3c107d4aec4d28c1da0a7d37ef856b]
+link ep to lstm_flow--><path d="M87.9789,534.9708 C87.8761,536.8489 87.7934,538.7523 87.7338,540.6763 C86.78,571.4613 91.745,607.5488 115,630.2988 C126.98,642.0188 173.4,636.0088 190,638.2988 C250.73,646.6688 274.13,628.6288 326,661.2988 C355.22,679.6988 377.72,711.2363 393.0375,738.5213 C396.8669,745.3426 400.2473,751.898 403.1717,757.916 C404.6338,760.925 405.982,763.7996 407.2152,766.5059 C407.8318,767.859 408.4196,769.1701 408.9787,770.4348 " fill="none" id="ep-&gt;lstm_flow" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="408.9787,770.4348,408.9987,760.5859,406.9573,765.8616,401.6816,763.8202,408.9787,770.4348" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="26" x="312" y="650.5547">uses</text><!--MD5=[da94e095e3db0bcc3bba1e30a004439f]
+@startuml Module_Evaluation
+
+title Evaluation Module - LSTM-Aware Policy Testing
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**evaluate_policy.py**" as eval #Plum {
+    
+    rectangle "**load_trained_model()**" as load {
+        note as n1
+            1. Initialize Ray
+            2. Register environment
+            3. PPO.from_checkpoint()
+            4. Returns algo with LSTM RLModule
+            
+            Uses New API Stack:
+            • SingleAgentEnvRunner
+            • RLModule with LSTM state
+        end note
+    }
+    
+    rectangle "**evaluate_episode()**" as ep {
+        note as n2
+            **LSTM-Aware Inference:**
+            
+            Uses env_runner.sample()
+            (handles LSTM hidden state
+            automatically!)
+            
+            Why not manual forward pass?
+            → LSTM needs state_in dict
+            → Complex tensor handling
+            → env_runner does it right
+            
+            Extracts from episode:
+            • observations
+            • rewards
+            • actions
+        end note
+    }
+    
+    rectangle "**evaluate_policy()**" as policy {
+        note as n3
+            Run 10 complete episodes
+            (48 steps each)
+            
+            Calculate:
+            • Mean reward: ~-22 ± 8
+            • Min/Max reward
+            • **Grid reduction: ~54%**
+            
+            Save metrics to:
+            figures/eval_metrics.npy
+        end note
+    }
+    
+    rectangle "**compare_with_baseline()**" as baseline {
+        note as n4
+            Compare trained agent vs:
+            
+            | Policy | Mean Return |
+            |- - - - - - - -|- - - - - - - - - - - - -|
+            | LSTM Agent | -22 |
+            | Random | -28 |
+            | Idle | -16 |
+            
+            Agent beats random!
+            (Idle can be competitive
+            when renewables high)
+        end note
+    }
+}
+
+rectangle "**Metrics Reconstructed**" as metrics #LightGreen {
+    note as n5
+        From Episode Observations:
+        ┌──────────────────────────────┐
+        │ rewards[] - from episode     │
+        │ soc[] - obs[:,4]             │
+        │ demand[] - obs[:,1] × 500    │
+        │ solar[] - obs[:,2] × 500     │
+        │ wind[] - obs[:,3] × 500      │
+        │ grid[] - estimated           │
+        │ actions[] - from episode     │
+        │ battery_power[] - estimated  │
+        └──────────────────────────────┘
+        
+        Saved for visualization
+    end note
+}
+
+rectangle "**LSTM State Flow**" as lstm_flow #LightBlue {
+    note as n6
+        During env_runner.sample():
+        
+        Step 1: h₀,c₀ = zeros
+        Step 2: h₁,c₁ = LSTM(obs₁, h₀,c₀)
+        Step 3: h₂,c₂ = LSTM(obs₂, h₁,c₁)
+        ...
+        Step 48: h₄₇,c₄₇ → final action
+        
+        State managed internally!
+    end note
+}
+
+load - -> ep : loads model
+ep - -> policy : runs episodes
+policy - -> baseline : compares
+policy - -> metrics : saves
+ep - -> lstm_flow : uses
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.9+10-Ubuntu-124.04
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

@@ -1,0 +1,141 @@
+@startuml PPO_Training_Flow
+
+title PPO + LSTM Training Process for Building Energy Management
+footer RLlib New API Stack Implementation
+
+skinparam backgroundColor #FEFEFE
+skinparam roundcorner 10
+skinparam shadowing false
+
+|Environment|
+|Agent|
+|Training|
+
+|Environment|
+start
+:Building Energy Environment;
+note right
+  **Episode Structure:**
+  - 48 steps (48 hours)
+  - Training window: first 15 days
+  - Random start within window
+  
+  **State (6 features):**
+  hour, demand, solar, wind, soc, net_demand
+  
+  **Actions:**
+  0=Charge, 1=Idle, 2=Discharge
+  
+  **Reward:**
+  -grid_ratio + battery bonuses
+end note
+
+|Agent|
+:LSTM + FC Policy Network;
+note right
+  **Architecture:**
+  Obs(6) → LSTM(128) → FC[256,256,128] → Actions(3)
+  
+  **LSTM maintains state:**
+  h (hidden), c (cell) = 128 dims each
+  max_seq_len = 48 (full episode)
+  
+  **Separate critic network**
+end note
+
+|Training|
+partition "**ITERATION** (repeat 100 times)" {
+    
+    partition "**BATCH COLLECTION** (train_batch_size=480)" #LightBlue {
+        
+        |Environment|
+        :Reset Environment\n(random start in first 15 days);
+        :Initialize LSTM state h₀, c₀ = zeros;
+        
+        repeat
+            |Agent|
+            :Observe State (6 features);
+            :LSTM processes: obs + (h,c);
+            :Output: new (h,c) + action logits;
+            :Sample Action from logits;
+            
+            |Environment|
+            :Execute Action (battery control);
+            :Calculate Reward;
+            :Return (obs, reward, done);
+            
+            |Training|
+            :Store Experience\n(state, action, reward, lstm_state);
+            
+        repeat while (steps < 480?) is (yes)
+        -> no (batch full);
+        
+        note right
+            10 episodes × 48 steps = 480
+            LSTM state tracked per episode
+        end note
+    }
+    
+    partition "**EPOCHS** (num_epochs=10)" #LightGreen {
+        
+        :Prepare Sequences\n(episodes as LSTM sequences);
+        
+        repeat
+            partition "**MINIBATCHES** (10 per epoch)" #LightYellow {
+                
+                repeat
+                    :Take 48 samples\n(1 episode per minibatch);
+                    
+                    :Forward pass through LSTM+FC;
+                    
+                    :Compute:\n- Policy Loss (PPO clip)\n- Value Loss\n- Entropy Bonus (0.01);
+                    
+                    :Backpropagation Through Time\n(gradients flow through LSTM);
+                    
+                    :Update Weights\n(lr=3e-4, grad_clip=0.5);
+                    
+                repeat while (more minibatches?) is (yes)
+                -> no;
+                
+                note right
+                    480 ÷ 48 = 10 minibatches
+                    Each = 1 full episode
+                end note
+            }
+            
+        repeat while (epoch < 10?) is (yes)
+        -> no (10 epochs done);
+        
+        note right
+            Same batch reused 10 times
+            Total updates: 10 × 10 = 100
+        end note
+    }
+    
+    |Training|
+    :Log Metrics:\n- episode_return_mean\n- policy_loss\n- entropy;
+    
+    if (iteration % 20 == 0?) then (yes)
+        :Save Checkpoint;
+    endif
+}
+
+:Save Final Model to\ncheckpoints/checkpoint_final/;
+stop
+
+legend right
+    | Parameter | Value | Description |
+    |-----------|-------|-------------|
+    | train_batch_size | 480 | Steps per iteration |
+    | minibatch_size | 48 | 1 episode per update |
+    | num_epochs | 10 | Reuse batch 10 times |
+    | num_iterations | 100 | Total training cycles |
+    | lr | 3e-4 | Learning rate |
+    | gamma | 0.99 | Discount factor |
+    | clip_param | 0.2 | PPO clipping range |
+    | entropy_coeff | 0.01 | Exploration bonus |
+    | lstm_cell_size | 128 | LSTM hidden dim |
+    | max_seq_len | 48 | Episode length |
+endlegend
+
+@enduml

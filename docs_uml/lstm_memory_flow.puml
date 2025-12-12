@@ -1,0 +1,97 @@
+@startuml LSTM_Memory_Flow
+
+title How LSTM Remembers Across Time Steps
+footer Temporal Pattern Learning for Energy Management
+
+skinparam backgroundColor white
+skinparam defaultFontSize 11
+
+rectangle "**Episode Timeline (48 hours)**" as timeline {
+    
+    rectangle "Hour 0 (Midnight)" as h0 #LightBlue {
+        card "obs₀: [hour=0, demand=80, solar=0, wind=50, soc=0.5, net=30]" as obs0
+        card "hidden₀: zeros(128), cell₀: zeros(128)" as hid0
+        card "LSTM processes → h₁, c₁" as lstm0
+        note bottom
+            No solar at night
+            Wind available
+            LSTM: Learn night patterns
+        end note
+    }
+    
+    rectangle "Hour 8 (Morning)" as h8 #LightGreen {
+        card "obs₈: [hour=8, demand=150, solar=200, wind=40, soc=0.3, net=-90]" as obs8
+        card "hidden₈: encodes night history" as hid8
+        card "LSTM processes → h₉, c₉" as lstm8
+        note bottom
+            Solar ramping up!
+            Excess renewable (net<0)
+            **Action: CHARGE**
+            Store solar for later
+        end note
+    }
+    
+    rectangle "Hour 14 (Peak Solar)" as h14 #LightYellow {
+        card "obs₁₄: [hour=14, demand=200, solar=450, wind=30, soc=0.8, net=-280]" as obs14
+        card "hidden₁₄: remembers morning charge" as hid14
+        card "LSTM processes → h₁₅, c₁₅" as lstm14
+        note bottom
+            Peak solar production!
+            Battery nearly full (0.8)
+            **Action: CHARGE** (top off)
+            Or IDLE if full
+        end note
+    }
+    
+    rectangle "Hour 19 (Evening Peak)" as h19 #LightCoral {
+        card "obs₁₉: [hour=19, demand=350, solar=50, wind=60, soc=0.95, net=240]" as obs19
+        card "hidden₁₉: knows daily pattern" as hid19
+        card "LSTM processes → h₂₀, c₂₀" as lstm19
+        note bottom
+            High demand, low solar!
+            Battery full from earlier
+            **Action: DISCHARGE**
+            Avoid grid at peak price
+        end note
+    }
+    
+    rectangle "Hour 23 (Night)" as h23 #Plum {
+        card "obs₂₃: [hour=23, demand=100, solar=0, wind=70, soc=0.4, net=30]" as obs23
+        card "hidden₂₃: full day context" as hid23
+        card "LSTM decides final action" as lstm23
+        note bottom
+            Low demand at night
+            Some wind available
+            **Action: IDLE**
+            Prepare for tomorrow
+        end note
+    }
+}
+
+h0 -right-> h8 : state flows →
+h8 -right-> h14 : memory builds →
+h14 -right-> h19 : patterns emerge →
+h19 -right-> h23 : learned strategy
+
+note bottom of timeline
+    **Why LSTM Matters for Energy Management:**
+    
+    Without LSTM (feed-forward only):
+    • Agent sees only current hour
+    • Can't anticipate solar drop at evening
+    • Doesn't know if battery was recently charged
+    
+    With LSTM:
+    • Remembers morning solar abundance
+    • Anticipates evening demand peak
+    • Plans charge/discharge across full day
+    • Learns: "charge when sun is up, discharge at peak demand"
+    
+    **Hidden State Encodes:**
+    • Time-of-day awareness
+    • Recent renewable availability
+    • Battery usage history
+    • Demand pattern recognition
+end note
+
+@enduml

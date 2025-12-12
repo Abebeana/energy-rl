@@ -1,0 +1,125 @@
+@startuml Module_Environment
+
+title Environment Module - Building Energy RL Environment
+footer Gymnasium-compatible environment for battery control
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**BuildingEnergyEnv**" as env #LightYellow {
+    
+    rectangle "**State (Observation)**" as state {
+        note as n1
+            6 normalized values [0, 1]:
+            ┌─────────────────────────────────────┐
+            │ 0. hour         (0-23 → 0-1)        │
+            │ 1. demand       (÷500 kW max)       │
+            │ 2. solar_gen    (÷500 kW capacity)  │
+            │ 3. wind_gen     (÷500 kW capacity)  │
+            │ 4. battery_soc  (0-1)               │
+            │ 5. net_demand   (demand-renewable)  │
+            └─────────────────────────────────────┘
+            
+            observation_space = Box(0, 1, shape=(6,))
+        end note
+    }
+    
+    rectangle "**Actions**" as actions {
+        note as n2
+            action_space = Discrete(3)
+            ┌─────────────────────────────┐
+            │ 0 = CHARGE                  │
+            │     Grid/Solar → Battery    │
+            │     -200 kW (into battery)  │
+            ├─────────────────────────────┤
+            │ 1 = IDLE                    │
+            │     No battery operation    │
+            │     0 kW                    │
+            ├─────────────────────────────┤
+            │ 2 = DISCHARGE               │
+            │     Battery → Building      │
+            │     +200 kW (out of battery)│
+            └─────────────────────────────┘
+        end note
+    }
+    
+    rectangle "**Reward Shaping**" as reward {
+        note as n3
+            **Goal:** Minimize grid electricity
+            
+            Base reward:
+              -grid_ratio (0 to -1 per step)
+            
+            Bonuses:
+              +0.3 if charging when excess renewable
+              +0.2 if discharging when high demand
+              +0.05 if SOC maintained > 30%
+            
+            Penalties:
+              -0.1 if SOC drops below 10%
+            
+            Episode return: -48 (worst) to ~0 (best)
+        end note
+    }
+    
+    rectangle "**Battery System**" as battery {
+        note as n4
+            Capacity: 500 kWh
+            Max Power: ±200 kW
+            Initial SOC: 50%
+            
+            SOC update:
+            new_soc = soc + (power × 1h) / capacity
+            Clipped to [0, 1]
+        end note
+    }
+    
+    rectangle "**Episode Structure**" as episode {
+        note as n5
+            Length: 48 steps (48 hours = 2 days)
+            
+            Training window: first 15 days
+            (hours 0-359 of data)
+            
+            Random start each episode
+            within training window
+        end note
+    }
+}
+
+rectangle "**Energy Balance per Step**" as balance #LightGreen {
+    note as n6
+        1. Get demand, solar, wind for current hour
+        2. Calculate net = demand - solar - wind
+        3. Apply battery action (charge/idle/discharge)
+        4. Grid import = max(0, net - battery_discharge)
+        5. Calculate reward
+        6. Return obs, reward, done, info
+        
+        **Info dict contains:**
+        demand, solar, wind, grid_import_kw,
+        actual_battery_power_kw
+    end note
+}
+
+rectangle "**Data Sources**" as data #LightBlue {
+    note as n7
+        Loaded from data/processed/:
+        • building_demand.npy (8784 hours)
+        • solar_generation.npy (500kW capacity)
+        • wind_generation.npy (500kW capacity)
+        
+        UAE location data
+        ~50% renewable coverage possible
+    end note
+}
+
+state -[hidden]-> actions
+actions -[hidden]-> reward
+reward -[hidden]-> battery
+battery -[hidden]-> episode
+
+env --> balance : step()
+data --> env : loads
+
+@enduml

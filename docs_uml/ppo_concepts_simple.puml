@@ -1,0 +1,63 @@
+@startuml PPO_Concepts_Simple
+
+title PPO + LSTM Training Concepts - Simple Overview
+footer Understanding Batch, Epoch, and Minibatch
+
+skinparam backgroundColor white
+skinparam defaultFontSize 14
+
+package "1 ITERATION (of 100 total)" {
+    
+    rectangle "**BATCH**\n(train_batch_size = 480 steps)" as batch #LightBlue {
+        
+        rectangle "Episode 1\n(48 steps)\nwith LSTM state" as ep1 #Azure
+        rectangle "Episode 2\n(48 steps)\nwith LSTM state" as ep2 #Azure
+        rectangle "..." as dots1
+        rectangle "Episode 10\n(48 steps)\nwith LSTM state" as ep10 #Azure
+    }
+    
+    note bottom of batch
+        Collect 480 steps (10 × 48-hour episodes)
+        LSTM hidden state tracked per episode
+        First 15 days of data used
+    end note
+    
+    rectangle "**EPOCHS** (num_epochs = 10)" as epochs #LightGreen {
+        
+        rectangle "Epoch 1" as e1 {
+            rectangle "Mini 1\n(Ep 1)" as m1 #LightYellow
+            rectangle "Mini 2\n(Ep 2)" as m2 #LightYellow
+            rectangle "..." as d1
+            rectangle "Mini 10\n(Ep 10)" as m10 #LightYellow
+        }
+        
+        rectangle "Epoch 2\n(same 10 episodes)" as e2 #PaleGreen
+        rectangle "..." as dots2
+        rectangle "Epoch 10\n(same 10 episodes)" as e10 #PaleGreen
+    }
+    
+    note bottom of epochs
+        Process batch 10 times
+        10 minibatches × 10 epochs = **100 weight updates per iteration**
+        
+        Minibatch = 1 full episode (48 steps)
+        Important for LSTM: process full sequences!
+    end note
+}
+
+batch -down-> epochs : split into\nepisode-sized\nminibatches
+
+note right of batch
+    **Why 48-step minibatches?**
+    
+    LSTM needs to see full sequences
+    to learn temporal patterns.
+    
+    Each minibatch = 1 complete episode
+    So LSTM can learn:
+    • Morning → Afternoon → Evening
+    • Solar rise → Solar peak → Solar set
+    • Demand cycles
+end note
+
+@enduml

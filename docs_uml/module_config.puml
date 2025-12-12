@@ -1,0 +1,98 @@
+@startuml Module_Config
+
+title Config Module - Centralized Configuration
+footer All paths and constants in one place
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+package "config/config.py" #LightBlue {
+    
+    rectangle "**Directory Structure**" as dirs {
+        note as n1
+            BASE_DIR = /home/.../rl_energy_management/
+            │
+            ├── src/
+            │   ├── config/     ← this module
+            │   ├── data/       ← data loading
+            │   ├── envs/       ← RL environment
+            │   ├── training/   ← PPO training
+            │   ├── evaluation/ ← policy testing
+            │   └── visualization/ ← plotting
+            │
+            ├── data/
+            │   ├── raw/        ← source CSVs
+            │   ├── processed/  ← NPY arrays
+            │   └── intermediate/
+            │
+            ├── checkpoints/    ← trained models
+            │
+            ├── figures/        ← output plots
+            │
+            └── docs/           ← documentation
+        end note
+    }
+    
+    rectangle "**Data Files**" as files {
+        note as n2
+            **Raw (CSV):**
+            • building_energy_data_extended.csv
+            • solar_uae.csv (500kW capacity)
+            • wind_uae.csv (500kW capacity)
+            
+            **Processed (NPY):**
+            • building_demand.npy
+            • solar_generation.npy
+            • wind_generation.npy
+            
+            **Output:**
+            • eval_metrics.npy
+        end note
+    }
+    
+    rectangle "**Constants**" as consts {
+        note as n3
+            | Constant | Value | Use |
+            |----------|-------|-----|
+            | BUILDING_ID | "B002" | Filter data |
+            | HOURS_PER_DAY | 24 | Time calc |
+            | HOURS_PER_YEAR | 8784 | Data length |
+        end note
+    }
+    
+    rectangle "**Exports**" as exports {
+        note as n4
+            Exported via __init__.py:
+            • BASE_DIR, DATA_DIR
+            • RAW_DIR, PROCESSED_DIR
+            • CHECKPOINTS_DIR
+            • FIGURES_DIR
+            • CONFIG_DIR
+            • All file paths
+        end note
+    }
+}
+
+rectangle "**Import Pattern**" as usage #LightGreen {
+    note as n5
+        # In any module:
+        from src.config import (
+            DATA_DIR,
+            CHECKPOINTS_DIR,
+            FIGURES_DIR,
+            PROCESSED_BUILDING_NPY,
+            ...
+        )
+        
+        # Paths are Path objects
+        # Can use / for joining:
+        model_path = CHECKPOINTS_DIR / "checkpoint_final"
+    end note
+}
+
+dirs -[hidden]-> files
+files -[hidden]-> consts
+consts -[hidden]-> exports
+exports --> usage
+
+@enduml

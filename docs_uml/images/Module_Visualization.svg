@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1272px" preserveAspectRatio="none" style="width:1633px;height:1272px;" version="1.1" viewBox="0 0 1633 1272" width="1633px" zoomAndPan="magnify"><defs><filter height="300%" id="fz30q88m42d0y" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="269" x="693.5" y="11.2559">Visualization Module - Results Analysis &amp; Plotting</text><!--MD5=[a4080ca8ad30fea310273361a6ba09d9]
+cluster viz--><rect fill="#FFDAB9" filter="url(#fz30q88m42d0y)" height="788" style="stroke: #000000; stroke-width: 1.5;" width="910" x="712" y="289.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="33" x="1150.5" y="303.0547">viz.py</text><!--MD5=[0f002b45633f5a8b53a2bf684322bd18]
+cluster ep_plot--><rect fill="#FFDAB9" filter="url(#fz30q88m42d0y)" height="447" style="stroke: #000000; stroke-width: 1.5;" width="403" x="744" y="598.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="132" x="879.5" y="612.0547">plot_episode_metrics()</text><!--MD5=[0480081d204a59f7da1e546850296ba0]
+cluster grid_plot--><rect fill="#FFDAB9" filter="url(#fz30q88m42d0y)" height="295" style="stroke: #000000; stroke-width: 1.5;" width="403" x="1187" y="674.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="119" x="1329" y="688.0547">plot_grid_reduction()</text><!--MD5=[a70b0d373322012744ecc119c63f921b]
+cluster main--><rect fill="#FFDAB9" filter="url(#fz30q88m42d0y)" height="198" style="stroke: #000000; stroke-width: 1.5;" width="295" x="1016" y="337.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="58" x="1134.5" y="351.0547">visualize()</text><!--MD5=[d488920694292103d4ceb8c6110bf2d3]
+cluster output--><rect fill="#90EE90" filter="url(#fz30q88m42d0y)" height="407.86" style="stroke: #000000; stroke-width: 1.5;" width="650" x="30" y="805.9388"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="68" x="321" y="819.1947">Output Files</text><!--MD5=[44054a76cb8470e06432330e4e5ed321]
+cluster input--><rect fill="#ADD8E6" filter="url(#fz30q88m42d0y)" height="188.72" style="stroke: #000000; stroke-width: 1.5;" width="414" x="715" y="46.0788"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="58" x="893" y="59.3347">Input Data</text><path d="M787,638.7988 L787,1021.3672 L1123,1021.3672 L1123,648.7988 L1113,638.7988 L787,638.7988 " fill="#FBFB77" filter="url(#fz30q88m42d0y)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1113,638.7988 L1113,648.7988 L1123,648.7988 L1113,638.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="149" x="793" y="655.0547">4-Panel Episode Analysis:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="793" y="668.8535">┌─────────────────────────────────┐</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="206" x="793" y="682.6523">│ Panel 1: Energy Supply/Demand   │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="283" x="793" y="696.4512">│ ────────────────────────────    │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="164" x="793" y="710.25">│ • Demand (red line)             │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="182" x="793" y="724.0488">│ • Solar generation (orange)     │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="175" x="793" y="737.8477">│ • Wind generation (blue)        │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="157" x="793" y="751.6465">│ • Grid import (gray fill)       │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="793" y="765.4453">├─────────────────────────────────┤</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="166" x="793" y="779.2441">│ Panel 2: Battery State          │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="283" x="793" y="793.043">│ ────────────────────────────    │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="177" x="793" y="806.8418">│ • SOC % over 48 hours           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="148" x="793" y="820.6406">│ • Green area fill               │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="201" x="793" y="834.4395">│ • Shows charge/discharge cycles │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="793" y="848.2383">├─────────────────────────────────┤</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="173" x="793" y="862.0371">│ Panel 3: Battery Power          │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="283" x="793" y="875.8359">│ ────────────────────────────    │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="189" x="793" y="889.6348">│ • +200kW discharge (green)      │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="171" x="793" y="903.4336">│ • -200kW charge (red)           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="162" x="793" y="917.2324">│ • Zero line reference           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="793" y="931.0313">├─────────────────────────────────┤</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="172" x="793" y="944.8301">│ Panel 4: Agent Actions          │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="283" x="793" y="958.6289">│ ────────────────────────────    │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="165" x="793" y="972.4277">│ • Color bars per hour           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="183" x="793" y="986.2266">│ • Red=Charge, Gray=Idle         │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="168" x="793" y="1000.0254">│ • Green=Discharge               │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="793" y="1013.8242">└─────────────────────────────────┘</text><path d="M1230,714.7988 L1230,945.5801 L1566,945.5801 L1566,724.7988 L1556,714.7988 L1230,714.7988 " fill="#FBFB77" filter="url(#fz30q88m42d0y)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1556,714.7988 L1556,724.7988 L1566,724.7988 L1556,714.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="127" x="1236" y="731.0547">2-Panel Grid Analysis:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="1236" y="744.8535">┌─────────────────────────────────┐</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="187" x="1236" y="758.6523">│ Panel 1: Energy Source Pie      │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="283" x="1236" y="772.4512">│ ────────────────────────────    │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="153" x="1236" y="786.25">│ • Grid electricity %            │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="172" x="1236" y="800.0488">│ • Direct renewables %           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="168" x="1236" y="813.8477">│ • Battery discharge %           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="115" x="1236" y="827.6465">│                                 │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="190" x="1236" y="841.4453">│ Shows ~54% grid reduction       │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="1236" y="855.2441">├─────────────────────────────────┤</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="191" x="1236" y="869.043">│ Panel 2: Hourly Comparison      │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="283" x="1236" y="882.8418">│ ────────────────────────────    │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="171" x="1236" y="896.6406">│ • Demand (blue bars)            │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="165" x="1236" y="910.4395">│ • Grid used (red bars)          │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="190" x="1236" y="924.2383">│ • Shows optimization per hour   │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="315" x="1236" y="938.0371">└─────────────────────────────────┘</text><path d="M1059.5,377.7988 L1059.5,511.9883 L1286.5,511.9883 L1286.5,387.7988 L1276.5,377.7988 L1059.5,377.7988 " fill="#FBFB77" filter="url(#fz30q88m42d0y)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1276.5,377.7988 L1276.5,387.7988 L1286.5,387.7988 L1276.5,377.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="97" x="1065.5" y="394.0547">Main Entry Point:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="206" x="1065.5" y="407.8535">1. Load eval_metrics.npy from figures/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="179" x="1065.5" y="421.6523">2. Extract: rewards, soc, demand,</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="131" x="1074.5" y="435.4512">solar, wind, grid, actions</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="181" x="1065.5" y="449.25">3. Generate episode_metrics.png</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="170" x="1065.5" y="463.0488">4. Generate grid_reduction.png</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="119" x="1065.5" y="476.8477">5. Print save locations</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="1068.5" y="490.6465"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="165" x="1065.5" y="504.4453">Called from main.py or directly</text><!--MD5=[5775c05b066be58687b29940cac95dfb]
+entity fig1--><rect fill="#FEFECE" filter="url(#fz30q88m42d0y)" height="33.5977" style="stroke: #000000; stroke-width: 1.5;" width="183" x="267.5" y="1147.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="163" x="277.5" y="1161.5547">figures/episode_metrics.png</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="109" x="277.5" y="1175.3535">(4-panel timeseries)</text><!--MD5=[3bad27c699064badc8c0384919d1e3bd]
+entity fig2--><rect fill="#FEFECE" filter="url(#fz30q88m42d0y)" height="33.5977" style="stroke: #000000; stroke-width: 1.5;" width="170" x="486" y="1147.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="150" x="496" y="1161.5547">figures/grid_reduction.png</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="86" x="496" y="1175.3535">(pie + bar chart)</text><path d="M54,1138.7988 L54,1190.1953 L232,1190.1953 L232,1148.7988 L222,1138.7988 L54,1138.7988 " fill="#FBFB77" filter="url(#fz30q88m42d0y)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M222,1138.7988 L222,1148.7988 L232,1148.7988 L222,1138.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="118" x="60" y="1155.0547">High resolution PNGs</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="103" x="60" y="1168.8535">Suitable for reports</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="157" x="60" y="1182.6523">Shows LSTM agent behavior</text><!--MD5=[19d3c6b5579e3fd0554ee5b7b1f08606]
+entity metrics--><rect fill="#FEFECE" filter="url(#fz30q88m42d0y)" height="19.7988" style="stroke: #000000; stroke-width: 1.5;" width="162" x="943" y="161.2988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="142" x="953" y="175.5547">figures/eval_metrics.npy</text><path d="M738.5,131.7988 L738.5,210.793 L907.5,210.793 L907.5,141.7988 L897.5,131.7988 L738.5,131.7988 " fill="#FBFB77" filter="url(#fz30q88m42d0y)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M897.5,131.7988 L897.5,141.7988 L907.5,141.7988 L897.5,131.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="148" x="744.5" y="148.0547">Saved by evaluate_policy()</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="148" x="744.5" y="161.8535">Contains last episode data:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="76" x="744.5" y="175.6523">• 48 timesteps</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="104" x="744.5" y="189.4512">• All energy metrics</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="80" x="744.5" y="203.25">• Actions taken</text><!--MD5=[28766bd31a9dd5db6ffc23f30e9df29a]
+link output to GMN266--><path d="M143,831.3588 C143,835.6088 143,1062.5788 143,1138.7088 " fill="none" id="output-GMN266" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><!--MD5=[b98e3e7c4a4059e45b96763ffd7dc47d]
+link input to GMN271--><path d="M823,70.8688 C823,72.5788 823,104.4688 823,131.6688 " fill="none" id="input-GMN271" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><!--MD5=[8afe4fe2d5607ce8b39fb0cbb9be458c]
+link metrics to main--><path d="M1024,181.3288 C1024,204.5188 1024,268.4638 1024,327.4276 C1024,329.2702 1024,331.1079 1024,332.9394 C1024,333.8552 1024,334.7694 1024,335.6818 C1024,336.138 1024,336.5938 1024,337.0491 " fill="none" id="metrics-&gt;main" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1024,337.0491,1028,328.0491,1024,332.0491,1020,328.0491,1024,337.0491" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="49" x="1025" y="271.0547">np.load()</text><!--MD5=[672592fc48223feff20b38591d8734a0]
+link main to ep_plot--><path d="M1015.7213,447.3384 C1015.5604,447.3704 1015.3974,447.403 1015.2323,447.4361 C1014.9021,447.5024 1014.5633,447.5707 1014.2161,447.6413 C1008.6609,448.7696 1000.9531,450.4486 991.6463,452.7671 C973.0325,457.4041 948.0225,464.5995 921.045,475.0651 C867.09,495.9963 805.265,530.0088 771,582.7988 C741.555,628.1638 736.4925,688.5863 738.9438,738.2551 C739.5566,750.6723 740.639,762.4173 741.9274,773.087 C742.5717,778.4218 743.2674,783.4878 743.9817,788.2345 " fill="none" id="main-&gt;ep_plot" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="743.9817,788.2345,746.5979,778.7395,743.2377,783.2902,738.687,779.93,743.9817,788.2345" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="25" x="785" y="572.0547">calls</text><!--MD5=[45a18c9722e1ec28b0d02bbb584c7a9f]
+link main to grid_plot--><path d="M1032.7806,536.1525 C1032.9417,536.4843 1033.105,536.8148 1033.2705,537.1441 C1035.9181,542.4132 1039.1263,547.3626 1043,551.7988 C1072.49,585.5688 1108.74,549.7188 1139,582.7988 C1157.6625,603.1988 1170.5313,628.487 1179.3275,655.0218 C1181.5266,661.6555 1183.4711,668.3671 1185.188,675.0998 C1185.6172,676.783 1186.0322,678.4674 1186.4334,680.1523 C1186.5337,680.5736 1186.6331,680.9948 1186.7317,681.4161 " fill="none" id="main-&gt;grid_plot" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1186.7317,681.4161,1188.5758,671.7414,1185.5925,676.5476,1180.7863,673.5642,1186.7317,681.4161" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="25" x="1128" y="572.0547">calls</text><!--MD5=[51109ccf92d7acbf1c3937e03d37e889]
+link ep_plot to fig1--><path d="M743.7233,980.3181 C743.5169,981.1887 743.3069,982.0592 743.0931,982.9295 C742.238,986.4105 741.3226,989.8874 740.3432,993.3523 C738.3844,1000.2822 736.1695,1007.1641 733.6684,1013.9348 C723.6644,1041.0176 709.0825,1066.3213 688,1085.7988 C615.5,1152.7888 564.39,1097.4188 469,1122.7988 C446.42,1128.8088 421.98,1137.5688 401.87,1145.4088 " fill="none" id="ep_plot-&gt;fig1" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="397.13,1147.2788,406.9693,1147.7128,401.7841,1145.4514,404.0455,1140.2663,397.13,1147.2788" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="63" x="676" y="1106.0547">plt.savefig()</text><!--MD5=[272b24bb423cb0e34c8219b30f5134b1]
+link grid_plot to fig2--><path d="M1194.2402,970.1487 C1194.0912,971.0188 1193.9386,971.8892 1193.7824,972.7599 C1191.2832,986.6902 1187.8552,1000.673 1183.2314,1014.1991 C1173.9837,1041.2513 1159.9525,1066.4763 1139,1085.7988 C1071.17,1148.3488 803.6,1160.9488 661.24,1163.1388 " fill="none" id="grid_plot-&gt;fig2" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="656.22,1163.2088,665.2762,1167.0799,661.2195,1163.1374,665.1619,1159.0807,656.22,1163.2088" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="63" x="1126" y="1106.0547">plt.savefig()</text><text fill="#888888" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="300" x="678" y="1259.0547">Matplotlib-based visualization of RL agent performance</text><!--MD5=[0ebf1c1e89fe1f385457b27575c2a632]
+@startuml Module_Visualization
+
+title Visualization Module - Results Analysis & Plotting
+footer Matplotlib-based visualization of RL agent performance
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**viz.py**" as viz #PeachPuff {
+    
+    rectangle "**plot_episode_metrics()**" as ep_plot {
+        note as n1
+            **4-Panel Episode Analysis:**
+            ┌─────────────────────────────────┐
+            │ Panel 1: Energy Supply/Demand   │
+            │ ────────────────────────────    │
+            │ • Demand (red line)             │
+            │ • Solar generation (orange)     │
+            │ • Wind generation (blue)        │
+            │ • Grid import (gray fill)       │
+            ├─────────────────────────────────┤
+            │ Panel 2: Battery State          │
+            │ ────────────────────────────    │
+            │ • SOC % over 48 hours           │
+            │ • Green area fill               │
+            │ • Shows charge/discharge cycles │
+            ├─────────────────────────────────┤
+            │ Panel 3: Battery Power          │
+            │ ────────────────────────────    │
+            │ • +200kW discharge (green)      │
+            │ • -200kW charge (red)           │
+            │ • Zero line reference           │
+            ├─────────────────────────────────┤
+            │ Panel 4: Agent Actions          │
+            │ ────────────────────────────    │
+            │ • Color bars per hour           │
+            │ • Red=Charge, Gray=Idle         │
+            │ • Green=Discharge               │
+            └─────────────────────────────────┘
+        end note
+    }
+    
+    rectangle "**plot_grid_reduction()**" as grid_plot {
+        note as n2
+            **2-Panel Grid Analysis:**
+            ┌─────────────────────────────────┐
+            │ Panel 1: Energy Source Pie      │
+            │ ────────────────────────────    │
+            │ • Grid electricity %            │
+            │ • Direct renewables %           │
+            │ • Battery discharge %           │
+            │                                 │
+            │ Shows ~54% grid reduction       │
+            ├─────────────────────────────────┤
+            │ Panel 2: Hourly Comparison      │
+            │ ────────────────────────────    │
+            │ • Demand (blue bars)            │
+            │ • Grid used (red bars)          │
+            │ • Shows optimization per hour   │
+            └─────────────────────────────────┘
+        end note
+    }
+    
+    rectangle "**visualize()**" as main {
+        note as n3
+            **Main Entry Point:**
+            1. Load eval_metrics.npy from figures/
+            2. Extract: rewards, soc, demand,
+               solar, wind, grid, actions
+            3. Generate episode_metrics.png
+            4. Generate grid_reduction.png
+            5. Print save locations
+            
+            Called from main.py or directly
+        end note
+    }
+}
+
+rectangle "**Output Files**" as output #LightGreen {
+    card "**figures/episode_metrics.png**\n(4-panel timeseries)" as fig1
+    card "**figures/grid_reduction.png**\n(pie + bar chart)" as fig2
+    
+    note bottom of output
+        High resolution PNGs
+        Suitable for reports
+        Shows LSTM agent behavior
+    end note
+}
+
+rectangle "**Input Data**" as input #LightBlue {
+    card "**figures/eval_metrics.npy**" as metrics
+    
+    note bottom of input
+        Saved by evaluate_policy()
+        Contains last episode data:
+        • 48 timesteps
+        • All energy metrics
+        • Actions taken
+    end note
+}
+
+metrics - -> main : np.load()
+main - -> ep_plot : calls
+main - -> grid_plot : calls
+ep_plot - -> fig1 : plt.savefig()
+grid_plot - -> fig2 : plt.savefig()
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.9+10-Ubuntu-124.04
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

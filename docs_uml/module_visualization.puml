@@ -1,0 +1,108 @@
+@startuml Module_Visualization
+
+title Visualization Module - Results Analysis & Plotting
+footer Matplotlib-based visualization of RL agent performance
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**viz.py**" as viz #PeachPuff {
+    
+    rectangle "**plot_episode_metrics()**" as ep_plot {
+        note as n1
+            **4-Panel Episode Analysis:**
+            ┌─────────────────────────────────┐
+            │ Panel 1: Energy Supply/Demand   │
+            │ ────────────────────────────    │
+            │ • Demand (red line)             │
+            │ • Solar generation (orange)     │
+            │ • Wind generation (blue)        │
+            │ • Grid import (gray fill)       │
+            ├─────────────────────────────────┤
+            │ Panel 2: Battery State          │
+            │ ────────────────────────────    │
+            │ • SOC % over 48 hours           │
+            │ • Green area fill               │
+            │ • Shows charge/discharge cycles │
+            ├─────────────────────────────────┤
+            │ Panel 3: Battery Power          │
+            │ ────────────────────────────    │
+            │ • +200kW discharge (green)      │
+            │ • -200kW charge (red)           │
+            │ • Zero line reference           │
+            ├─────────────────────────────────┤
+            │ Panel 4: Agent Actions          │
+            │ ────────────────────────────    │
+            │ • Color bars per hour           │
+            │ • Red=Charge, Gray=Idle         │
+            │ • Green=Discharge               │
+            └─────────────────────────────────┘
+        end note
+    }
+    
+    rectangle "**plot_grid_reduction()**" as grid_plot {
+        note as n2
+            **2-Panel Grid Analysis:**
+            ┌─────────────────────────────────┐
+            │ Panel 1: Energy Source Pie      │
+            │ ────────────────────────────    │
+            │ • Grid electricity %            │
+            │ • Direct renewables %           │
+            │ • Battery discharge %           │
+            │                                 │
+            │ Shows ~54% grid reduction       │
+            ├─────────────────────────────────┤
+            │ Panel 2: Hourly Comparison      │
+            │ ────────────────────────────    │
+            │ • Demand (blue bars)            │
+            │ • Grid used (red bars)          │
+            │ • Shows optimization per hour   │
+            └─────────────────────────────────┘
+        end note
+    }
+    
+    rectangle "**visualize()**" as main {
+        note as n3
+            **Main Entry Point:**
+            1. Load eval_metrics.npy from figures/
+            2. Extract: rewards, soc, demand,
+               solar, wind, grid, actions
+            3. Generate episode_metrics.png
+            4. Generate grid_reduction.png
+            5. Print save locations
+            
+            Called from main.py or directly
+        end note
+    }
+}
+
+rectangle "**Output Files**" as output #LightGreen {
+    card "**figures/episode_metrics.png**\n(4-panel timeseries)" as fig1
+    card "**figures/grid_reduction.png**\n(pie + bar chart)" as fig2
+    
+    note bottom of output
+        High resolution PNGs
+        Suitable for reports
+        Shows LSTM agent behavior
+    end note
+}
+
+rectangle "**Input Data**" as input #LightBlue {
+    card "**figures/eval_metrics.npy**" as metrics
+    
+    note bottom of input
+        Saved by evaluate_policy()
+        Contains last episode data:
+        • 48 timesteps
+        • All energy metrics
+        • Actions taken
+    end note
+}
+
+metrics --> main : np.load()
+main --> ep_plot : calls
+main --> grid_plot : calls
+ep_plot --> fig1 : plt.savefig()
+grid_plot --> fig2 : plt.savefig()
+
+@enduml

@@ -1,0 +1,105 @@
+@startuml LSTM_Architecture
+
+title PPO with LSTM - Neural Network Architecture
+footer RLlib New API Stack Implementation
+
+skinparam backgroundColor white
+skinparam defaultFontSize 11
+
+rectangle "**OBSERVATION (from environment)**" as obs #LightBlue {
+    note as n_obs
+        Shape: (6,)
+        ┌──────────────────────────────────┐
+        │ 0: hour (normalized 0-1)         │
+        │ 1: demand (normalized by 500kW)  │
+        │ 2: solar (normalized by 500kW)   │
+        │ 3: wind (normalized by 500kW)    │
+        │ 4: battery SOC (0-1)             │
+        │ 5: net_demand (normalized)       │
+        └──────────────────────────────────┘
+    end note
+}
+
+rectangle "**LSTM LAYER**" as lstm #LightGreen {
+    note as n_lstm
+        lstm_cell_size = 128
+        max_seq_len = 48 (full episode)
+        
+        ┌─────────────────────────────────────────┐
+        │  LSTM maintains MEMORY across steps     │
+        │                                         │
+        │  Hidden State: h (128 dims)             │
+        │  Cell State: c (128 dims)               │
+        │                                         │
+        │  Step 1: obs₁ → h₁, c₁                  │
+        │  Step 2: obs₂ + (h₁,c₁) → h₂, c₂        │
+        │  Step 3: obs₃ + (h₂,c₂) → h₃, c₃        │
+        │  ...                                    │
+        │  Step 48: obs₄₈ + (h₄₇,c₄₇) → h₄₈, c₄₈  │
+        │                                         │
+        │  Learns: time-of-day patterns           │
+        │          renewable availability cycles  │
+        │          demand fluctuations            │
+        └─────────────────────────────────────────┘
+    end note
+}
+
+rectangle "**ACTOR NETWORK (Policy)**" as actor #LightYellow {
+    note as n_actor
+        fcnet_hiddens = [256, 256, 128]
+        activation = tanh
+        
+        LSTM output (128)
+             ↓
+        Dense(256) + tanh
+             ↓
+        Dense(256) + tanh
+             ↓
+        Dense(128) + tanh
+             ↓
+        **Action Logits (3)**
+        [charge, idle, discharge]
+    end note
+}
+
+rectangle "**CRITIC NETWORK (Value)**" as critic #Plum {
+    note as n_critic
+        vf_share_layers = False
+        (Separate network from actor)
+        
+        LSTM output (128)
+             ↓
+        Dense(256) + tanh
+             ↓
+        Dense(256) + tanh
+             ↓
+        Dense(128) + tanh
+             ↓
+        **Value (1)**
+        Estimated episode return
+    end note
+}
+
+rectangle "**ACTION SELECTION**" as action #LightCoral {
+    note as n_action
+        During Training:
+          Sample from softmax(logits)
+          (exploration via entropy bonus)
+        
+        During Inference:
+          action = argmax(logits)
+          (greedy selection)
+        
+        Action meanings:
+          0 = Charge battery (-200kW)
+          1 = Idle (0kW)
+          2 = Discharge battery (+200kW)
+    end note
+}
+
+obs --> lstm : input
+lstm --> actor : hidden state
+lstm --> critic : hidden state (separate)
+actor --> action : logits
+
+@enduml

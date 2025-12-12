@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="640px" preserveAspectRatio="none" style="width:4667px;height:640px;" version="1.1" viewBox="0 0 4667 640" width="4667px" zoomAndPan="magnify"><defs><filter height="300%" id="fe33lnef4p6zl" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="213" x="2230.5" y="10.3179">How LSTM Remembers Across Time Steps</text><!--MD5=[08e9bca1417daa74bf89fbf3855bbac8]
+cluster timeline--><rect fill="#FFFFFF" filter="url(#fe33lnef4p6zl)" height="402.5" style="stroke: #000000; stroke-width: 1.5;" width="4280" x="30" y="179.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="148" x="2096" y="191.9668">Episode Timeline (48 hours)</text><!--MD5=[0365d19fa998085a29ce214269dd8d85]
+cluster h0--><rect fill="#ADD8E6" filter="url(#fe33lnef4p6zl)" height="301" style="stroke: #000000; stroke-width: 1.5;" width="811" x="3451" y="234.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="93" x="3810" y="246.9668">Hour 0 (Midnight)</text><!--MD5=[88ba80b2914962efa791f7397430abad]
+cluster h8--><rect fill="#90EE90" filter="url(#fe33lnef4p6zl)" height="307.5" style="stroke: #000000; stroke-width: 1.5;" width="796" x="2615" y="234.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="90" x="2968" y="246.9668">Hour 8 (Morning)</text><!--MD5=[d56a43a83dbad4118e6e84d4ce14cebb]
+cluster h14--><rect fill="#FFFFE0" filter="url(#fe33lnef4p6zl)" height="307.5" style="stroke: #000000; stroke-width: 1.5;" width="854" x="1721" y="234.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="107" x="2094.5" y="246.9668">Hour 14 (Peak Solar)</text><!--MD5=[e40c109adde37989df82139da57da1e5]
+cluster h19--><rect fill="#F08080" filter="url(#fe33lnef4p6zl)" height="307.5" style="stroke: #000000; stroke-width: 1.5;" width="811" x="870" y="234.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="123" x="1214" y="246.9668">Hour 19 (Evening Peak)</text><!--MD5=[cc812f537036430f7c7e00ac9eea55f6]
+cluster h23--><rect fill="#DDA0DD" filter="url(#fe33lnef4p6zl)" height="307.5" style="stroke: #000000; stroke-width: 1.5;" width="760" x="70" y="234.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="81" x="409.5" y="246.9668">Hour 23 (Night)</text><!--MD5=[f58f98af4079829aab61b186e86e8647]
+entity obs0--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="323" x="3914.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="303" x="3924.5" y="301.9668">obs₀: [hour=0, demand=80, solar=0, wind=50, soc=0.5, net=30]</text><!--MD5=[d675e20fcc573e2d85147ea66d8eea60]
+entity hid0--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="202" x="3677" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="182" x="3687" y="301.9668">hidden₀: zeros(128), cell₀: zeros(128)</text><!--MD5=[22c9c235b3f2fd06887eb1ad66f6a24b]
+entity lstm0--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="147" x="3494.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="127" x="3504.5" y="301.9668">LSTM processes → h₁, c₁</text><path d="M3494.5,463.6489 L3494.5,511.5957 A0,0 0 0 0 3494.5,511.5957 L3647.5,511.5957 A0,0 0 0 0 3647.5,511.5957 L3647.5,473.6489 L3637.5,463.6489 L3574.63,463.6489 L3568.14,307.6889 L3566.63,463.6489 L3494.5,463.6489 A0,0 0 0 0 3494.5,463.6489 " fill="#FBFB77" filter="url(#fe33lnef4p6zl)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M3637.5,463.6489 L3637.5,473.6489 L3647.5,473.6489 L3637.5,463.6489 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="79" x="3500.5" y="478.9668">No solar at night</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="69" x="3500.5" y="491.6157">Wind available</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="132" x="3500.5" y="504.2646">LSTM: Learn night patterns</text><!--MD5=[116865fa6a5d57945512d5df6783dd8e]
+entity obs8--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="345" x="3042.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="325" x="3052.5" y="301.9668">obs₈: [hour=8, demand=150, solar=200, wind=40, soc=0.3, net=-90]</text><!--MD5=[67d5d7bc18de9ebf607ce4b1085420c4]
+entity hid8--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="166" x="2841" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="146" x="2851" y="301.9668">hidden₈: encodes night history</text><!--MD5=[1f7b46fc3056b2688b51314649e6d72b]
+entity lstm8--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="147" x="2658.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="127" x="2668.5" y="301.9668">LSTM processes → h₉, c₉</text><path d="M2657.5,457.1489 L2657.5,517.7446 A0,0 0 0 0 2657.5,517.7446 L2806.5,517.7446 A0,0 0 0 0 2806.5,517.7446 L2806.5,467.1489 L2796.5,457.1489 L2736,457.1489 L2732,307.6889 L2728,457.1489 L2657.5,457.1489 A0,0 0 0 0 2657.5,457.1489 " fill="#FBFB77" filter="url(#fe33lnef4p6zl)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M2796.5,457.1489 L2796.5,467.1489 L2806.5,467.1489 L2796.5,457.1489 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="2663.5" y="472.4668">Solar ramping up!</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="128" x="2663.5" y="485.1157">Excess renewable (net&lt;0)</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="90" x="2663.5" y="497.7646">Action: CHARGE</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="93" x="2663.5" y="510.4136">Store solar for later</text><!--MD5=[194c520d6fb5d3512fa609d35dfce55e]
+entity obs14--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="361" x="2190.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="341" x="2200.5" y="301.9668">obs₁₄: [hour=14, demand=200, solar=450, wind=30, soc=0.8, net=-280]</text><!--MD5=[79fb53176911d93934bf7e735f23c5fc]
+entity hid14--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="201" x="1954.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="181" x="1964.5" y="301.9668">hidden₁₄: remembers morning charge</text><!--MD5=[b84ec2ebccbd6508198f96c78ce59496]
+entity lstm14--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="155" x="1764.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="135" x="1774.5" y="301.9668">LSTM processes → h₁₅, c₁₅</text><path d="M1766,457.1489 L1766,517.7446 A0,0 0 0 0 1766,517.7446 L1918,517.7446 A0,0 0 0 0 1918,517.7446 L1918,467.1489 L1908,457.1489 L1846,457.1489 L1842,307.6889 L1838,457.1489 L1766,457.1489 A0,0 0 0 0 1766,457.1489 " fill="#FBFB77" filter="url(#fe33lnef4p6zl)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1908,457.1489 L1908,467.1489 L1918,467.1489 L1908,457.1489 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="109" x="1772" y="472.4668">Peak solar production!</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="110" x="1772" y="485.1157">Battery nearly full (0.8)</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="90" x="1772" y="497.7646">Action: CHARGE</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="38" x="1865" y="497.7646">(top off)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="64" x="1772" y="510.4136">Or IDLE if full</text><!--MD5=[2a2cc0a3e95d2b8820b3b774ebc91e19]
+entity obs19--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="357" x="1299.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="337" x="1309.5" y="301.9668">obs₁₉: [hour=19, demand=350, solar=50, wind=60, soc=0.95, net=240]</text><!--MD5=[983ec801809d463a2d48e521520d71f0]
+entity hid19--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="160" x="1104" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="140" x="1114" y="301.9668">hidden₁₉: knows daily pattern</text><!--MD5=[5097c6babe89dddf06c5128a537e8fbd]
+entity lstm19--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="155" x="913.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="135" x="923.5" y="301.9668">LSTM processes → h₂₀, c₂₀</text><path d="M922.5,457.1489 L922.5,517.7446 A0,0 0 0 0 922.5,517.7446 L1059.5,517.7446 A0,0 0 0 0 1059.5,517.7446 L1059.5,467.1489 L1049.5,457.1489 L995,457.1489 L991,307.6889 L987,457.1489 L922.5,457.1489 A0,0 0 0 0 922.5,457.1489 " fill="#FBFB77" filter="url(#fe33lnef4p6zl)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M1049.5,457.1489 L1049.5,467.1489 L1059.5,467.1489 L1049.5,457.1489 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="116" x="928.5" y="472.4668">High demand, low solar!</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="109" x="928.5" y="485.1157">Battery full from earlier</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="108" x="928.5" y="497.7646">Action: DISCHARGE</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="114" x="928.5" y="510.4136">Avoid grid at peak price</text><!--MD5=[6f8e556fe2f70c2e06e0caf93f30bb67]
+entity obs23--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="339" x="466.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="319" x="476.5" y="301.9668">obs₂₃: [hour=23, demand=100, solar=0, wind=70, soc=0.4, net=30]</text><!--MD5=[64319c4ecddc54e29172748fa42b4217]
+entity hid23--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="139" x="292.5" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="119" x="302.5" y="301.9668">hidden₂₃: full day context</text><!--MD5=[9460a506add95090de3618a01af4217a]
+entity lstm23--><rect fill="#FEFECE" filter="url(#fe33lnef4p6zl)" height="18.6489" style="stroke: #000000; stroke-width: 1.5;" width="144" x="113" y="288.6489"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="124" x="123" y="301.9668">LSTM decides final action</text><path d="M122.5,457.1489 L122.5,517.7446 A0,0 0 0 0 122.5,517.7446 L247.5,517.7446 A0,0 0 0 0 247.5,517.7446 L247.5,467.1489 L237.5,457.1489 L189,457.1489 L185,307.6889 L181,457.1489 L122.5,457.1489 A0,0 0 0 0 122.5,457.1489 " fill="#FBFB77" filter="url(#fe33lnef4p6zl)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M237.5,457.1489 L237.5,467.1489 L247.5,467.1489 L237.5,457.1489 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="100" x="128.5" y="472.4668">Low demand at night</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="98" x="128.5" y="485.1157">Some wind available</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="67" x="128.5" y="497.7646">Action: IDLE</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="104" x="128.5" y="510.4136">Prepare for tomorrow</text><path d="M4334.5,368.6489 L4334.5,606.3296 L4655.5,606.3296 L4655.5,378.6489 L4645.5,368.6489 L4334.5,368.6489 " fill="#FBFB77" filter="url(#fe33lnef4p6zl)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M4645.5,368.6489 L4645.5,378.6489 L4655.5,378.6489 L4645.5,368.6489 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="231" x="4340.5" y="383.9668">Why LSTM Matters for Energy Management:</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="0" x="4343.5" y="396.6157"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="167" x="4340.5" y="409.2646">Without LSTM (feed-forward only):</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="148" x="4340.5" y="421.9136">• Agent sees only current hour</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="186" x="4340.5" y="434.5625">• Can't anticipate solar drop at evening</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="226" x="4340.5" y="447.2114">• Doesn't know if battery was recently charged</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="0" x="4343.5" y="459.8604"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="56" x="4340.5" y="472.5093">With LSTM:</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="193" x="4340.5" y="485.1582">• Remembers morning solar abundance</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="170" x="4340.5" y="497.8071">• Anticipates evening demand peak</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="196" x="4340.5" y="510.4561">• Plans charge/discharge across full day</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="300" x="4340.5" y="523.105">• Learns: "charge when sun is up, discharge at peak demand"</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="0" x="4343.5" y="535.7539"/><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="121" x="4340.5" y="548.4028">Hidden State Encodes:</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="123" x="4340.5" y="561.0518">• Time-of-day awareness</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="147" x="4340.5" y="573.7007">• Recent renewable availability</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="111" x="4340.5" y="586.3496">• Battery usage history</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="141" x="4340.5" y="598.9985">• Demand pattern recognition</text><!--MD5=[d97b7d15420ffae229680df1926e93a6]
+link h0 to h8--><path d="M3450.8443,260.0817 C3450.7921,259.9075 3450.7395,259.733 3450.6867,259.5582 C3450.5809,259.2086 3450.474,258.8579 3450.3658,258.5062 C3449.5,255.692 3448.5544,252.8088 3447.5225,249.8852 C3439.2675,226.4964 3425.495,200.5239 3403,186.6489 C3331.03,142.2589 2706.62,132.1089 2642,186.6489 C2632.845,194.3739 2626.9744,204.7483 2623.3427,216.0708 C2621.5268,221.7321 2620.2707,227.6303 2619.4436,233.553 C2619.4177,233.7381 2619.3923,233.9232 2619.3673,234.1083 " fill="none" id="h0-&gt;h8" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="2619.3673,234.1083,2624.5363,225.7249,2620.0368,229.1533,2616.6084,224.6538,2619.3673,234.1083" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="66" x="3008" y="152.9668">state flows →</text><!--MD5=[0ac82b11733324b6befa7fb8f5986b53]
+link h8 to h14--><path d="M2614.8443,260.0817 C2614.7921,259.9075 2614.7395,259.733 2614.6867,259.5582 C2614.5809,259.2086 2614.474,258.8579 2614.3658,258.5062 C2613.5,255.692 2612.5544,252.8088 2611.5225,249.8852 C2603.2675,226.4964 2589.495,200.5239 2567,186.6489 C2489.55,138.8789 1817.54,127.9589 1748,186.6489 C1738.845,194.3739 1732.9744,204.7483 1729.3427,216.0708 C1727.5268,221.7321 1726.2707,227.6303 1725.4436,233.553 C1725.4177,233.7381 1725.3923,233.9232 1725.3673,234.1083 " fill="none" id="h8-&gt;h14" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="1725.3673,234.1083,1730.5363,225.7249,1726.0368,229.1533,1722.6084,224.6538,1725.3673,234.1083" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="2130.5" y="152.9668">memory builds →</text><!--MD5=[e6a6a87d93ee03f75f08ab609c69fdbd]
+link h14 to h19--><path d="M1720.8443,260.0817 C1720.7921,259.9075 1720.7395,259.733 1720.6867,259.5582 C1720.5809,259.2086 1720.474,258.8579 1720.3658,258.5062 C1719.5,255.692 1718.5544,252.8088 1717.5225,249.8852 C1709.2675,226.4964 1695.495,200.5239 1673,186.6489 C1599.61,141.3889 962.89,131.0389 897,186.6489 C887.845,194.3739 881.9744,204.7483 878.3427,216.0708 C876.5268,221.7321 875.2707,227.6303 874.4436,233.553 C874.4177,233.7381 874.3923,233.9232 874.3673,234.1083 " fill="none" id="h14-&gt;h19" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="874.3673,234.1083,879.5363,225.7249,875.0368,229.1533,871.6084,224.6538,874.3673,234.1083" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="94" x="1253" y="152.9668">patterns emerge →</text><!--MD5=[393f436a2bc25059372f698a56c8d64e]
+link h19 to h23--><path d="M869.8443,260.0817 C869.7921,259.9075 869.7395,259.733 869.6867,259.5582 C869.5809,259.2086 869.474,258.8579 869.3658,258.5062 C868.5,255.692 867.5544,252.8088 866.5225,249.8852 C858.2675,226.4964 844.495,200.5239 822,186.6489 C753.44,144.3589 158.56,134.6889 97,186.6489 C87.845,194.3739 81.9744,204.7483 78.3427,216.0708 C76.5268,221.7321 75.2707,227.6303 74.4436,233.553 C74.4177,233.7381 74.3923,233.9232 74.3673,234.1083 " fill="none" id="h19-&gt;h23" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="74.3673,234.1083,79.5363,225.7249,75.0368,229.1533,71.6084,224.6538,74.3673,234.1083" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="79" x="435.5" y="152.9668">learned strategy</text><!--MD5=[b53a76b9627f76854b7ca13e79a7fb4a]
+link timeline to GMN107--><path d="M4310.1906,307.1094 C4310.3208,307.2359 4310.4524,307.3638 4310.5854,307.493 C4311.1174,308.0098 4311.6715,308.5481 4312.247,309.1072 C4313.398,310.2255 4314.6346,311.4269 4315.951,312.7058 C4318.5837,315.2635 4321.5353,318.1311 4324.7588,321.2627 C4337.6525,333.7889 4354.895,350.5389 4373.47,368.5789 " fill="none" id="timeline-GMN107" style="stroke: #A80036; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><text fill="#888888" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="249" x="2212.5" y="626.9668">Temporal Pattern Learning for Energy Management</text><!--MD5=[624478eb2c1877a6f0612bbfbea00371]
+@startuml LSTM_Memory_Flow
+
+title How LSTM Remembers Across Time Steps
+footer Temporal Pattern Learning for Energy Management
+
+skinparam backgroundColor white
+skinparam defaultFontSize 11
+
+rectangle "**Episode Timeline (48 hours)**" as timeline {
+    
+    rectangle "Hour 0 (Midnight)" as h0 #LightBlue {
+        card "obs₀: [hour=0, demand=80, solar=0, wind=50, soc=0.5, net=30]" as obs0
+        card "hidden₀: zeros(128), cell₀: zeros(128)" as hid0
+        card "LSTM processes → h₁, c₁" as lstm0
+        note bottom
+            No solar at night
+            Wind available
+            LSTM: Learn night patterns
+        end note
+    }
+    
+    rectangle "Hour 8 (Morning)" as h8 #LightGreen {
+        card "obs₈: [hour=8, demand=150, solar=200, wind=40, soc=0.3, net=-90]" as obs8
+        card "hidden₈: encodes night history" as hid8
+        card "LSTM processes → h₉, c₉" as lstm8
+        note bottom
+            Solar ramping up!
+            Excess renewable (net<0)
+            **Action: CHARGE**
+            Store solar for later
+        end note
+    }
+    
+    rectangle "Hour 14 (Peak Solar)" as h14 #LightYellow {
+        card "obs₁₄: [hour=14, demand=200, solar=450, wind=30, soc=0.8, net=-280]" as obs14
+        card "hidden₁₄: remembers morning charge" as hid14
+        card "LSTM processes → h₁₅, c₁₅" as lstm14
+        note bottom
+            Peak solar production!
+            Battery nearly full (0.8)
+            **Action: CHARGE** (top off)
+            Or IDLE if full
+        end note
+    }
+    
+    rectangle "Hour 19 (Evening Peak)" as h19 #LightCoral {
+        card "obs₁₉: [hour=19, demand=350, solar=50, wind=60, soc=0.95, net=240]" as obs19
+        card "hidden₁₉: knows daily pattern" as hid19
+        card "LSTM processes → h₂₀, c₂₀" as lstm19
+        note bottom
+            High demand, low solar!
+            Battery full from earlier
+            **Action: DISCHARGE**
+            Avoid grid at peak price
+        end note
+    }
+    
+    rectangle "Hour 23 (Night)" as h23 #Plum {
+        card "obs₂₃: [hour=23, demand=100, solar=0, wind=70, soc=0.4, net=30]" as obs23
+        card "hidden₂₃: full day context" as hid23
+        card "LSTM decides final action" as lstm23
+        note bottom
+            Low demand at night
+            Some wind available
+            **Action: IDLE**
+            Prepare for tomorrow
+        end note
+    }
+}
+
+h0 -right-> h8 : state flows →
+h8 -right-> h14 : memory builds →
+h14 -right-> h19 : patterns emerge →
+h19 -right-> h23 : learned strategy
+
+note bottom of timeline
+    **Why LSTM Matters for Energy Management:**
+    
+    Without LSTM (feed-forward only):
+    • Agent sees only current hour
+    • Can't anticipate solar drop at evening
+    • Doesn't know if battery was recently charged
+    
+    With LSTM:
+    • Remembers morning solar abundance
+    • Anticipates evening demand peak
+    • Plans charge/discharge across full day
+    • Learns: "charge when sun is up, discharge at peak demand"
+    
+    **Hidden State Encodes:**
+    • Time-of-day awareness
+    • Recent renewable availability
+    • Battery usage history
+    • Demand pattern recognition
+end note
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.9+10-Ubuntu-124.04
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

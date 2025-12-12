@@ -1,0 +1,91 @@
+@startuml PPO_Data_Flow
+
+title Data Flow: Episode → Batch → Minibatch → Epoch
+footer PPO + LSTM Training Data Pipeline
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+left to right direction
+
+rectangle "**EPISODE**" as episode #Azure {
+    note as n1
+        1 Episode = 48 steps
+        (48 hours of building simulation)
+        
+        Each step:
+        • State (6 values)
+        • Action (0,1,2)
+        • Reward
+        • LSTM hidden state (h,c)
+        
+        LSTM state flows through
+        all 48 timesteps
+    end note
+}
+
+rectangle "**BATCH**" as batch #LightBlue {
+    note as n2
+        train_batch_size = 480 steps
+        
+        = 10 complete episodes
+        
+        LSTM state tracked per episode
+        Training on first 15 days data
+    end note
+}
+
+rectangle "**MINIBATCH**" as mini #LightYellow {
+    note as n3
+        minibatch_size = 48 steps
+        
+        = 1 full episode
+        
+        480 ÷ 48 = 10 minibatches
+        
+        **Important for LSTM:**
+        Process full sequences to learn
+        temporal patterns!
+    end note
+}
+
+rectangle "**EPOCH**" as epoch #LightGreen {
+    note as n4
+        num_epochs = 10
+        
+        Process all 10 minibatches
+        10 times (shuffle order each epoch)
+        
+        Total: 10 × 10 = 100 updates
+        per iteration
+    end note
+}
+
+rectangle "**ITERATION**" as iter #LightCoral {
+    note as n5
+        num_iterations = 100
+        
+        Collect new batch (10 episodes)
+        Train for 10 epochs
+        Repeat 100 times
+        
+        Total steps: 100 × 480 = 48,000
+        Total updates: 100 × 100 = 10,000
+    end note
+}
+
+episode --> batch : collect\n10 episodes
+batch --> mini : split into\n10 episode-sized chunks
+mini --> epoch : process\n10 times
+epoch --> iter : repeat\n100 times
+
+note bottom of episode
+    **Why episode-sized minibatches?**
+    LSTM needs complete sequences
+    to learn temporal patterns like:
+    • Solar cycle (morning→noon→evening)
+    • Demand patterns (work hours)
+    • Battery strategy over 48 hours
+end note
+
+@enduml

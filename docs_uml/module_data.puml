@@ -1,0 +1,108 @@
+@startuml Module_Data
+
+title Data Module - Data Processing Pipeline
+footer Converts CSV sources to optimized NumPy arrays
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**Raw Data (CSV)**" as raw #LightCoral {
+    card "building_energy_data_extended.csv\n(Building B002 consumption)" as csv1
+    card "solar_uae.csv\n(500kW PV system)" as csv2
+    card "wind_uae.csv\n(500kW wind turbine)" as csv3
+    
+    note bottom of raw
+        **Data Sources:**
+        Building: UAE commercial building
+        Solar/Wind: renewables.ninja API
+        Location: UAE coordinates
+        Period: 1 year (8784 hours)
+    end note
+}
+
+rectangle "**data/data_loader.py**" as loader #LightBlue {
+    
+    rectangle "process_building_data()" as pb {
+        note right
+            1. Read CSV
+            2. Filter building ID = "B002"
+            3. Resample to hourly (mean)
+            4. Forward-fill missing values
+            5. Extract 'consumption' column
+            6. Save as NumPy array
+        end note
+    }
+    
+    rectangle "process_solar_data()" as ps {
+        note right
+            1. Read CSV (skip 3 header rows)
+            2. Parse datetime index
+            3. Extract 'electricity' (kW)
+            4. Resample to hourly
+            5. Fill NaN with 0
+            6. **Scale: 500kW capacity**
+        end note
+    }
+    
+    rectangle "process_wind_data()" as pw {
+        note right
+            Same process as solar
+            **Scale: 500kW capacity**
+            
+            Combined solar+wind can
+            cover ~50% of demand
+        end note
+    }
+    
+    rectangle "process_all_data()" as all {
+        note right
+            Main entry point
+            Calls all three functions
+            Called from main.py
+        end note
+    }
+}
+
+rectangle "**Processed Data (NPY)**" as processed #LightGreen {
+    card "building_demand.npy\n8784 values (kW)" as npy1
+    card "solar_generation.npy\n8784 values (kW)\nPeak: ~450kW midday" as npy2
+    card "wind_generation.npy\n8784 values (kW)\nVariable: 0-400kW" as npy3
+    
+    note bottom of processed
+        **NumPy Arrays:**
+        • Fast loading (np.load)
+        • Used by BuildingEnergyEnv
+        • Training uses first 15 days
+          (hours 0-359)
+    end note
+}
+
+rectangle "**Data Statistics**" as stats #LightYellow {
+    note as n_stats
+        | Metric | Building | Solar | Wind |
+        |--------|----------|-------|------|
+        | Mean | ~200 kW | ~150 kW | ~100 kW |
+        | Max | ~400 kW | ~450 kW | ~400 kW |
+        | Min | ~50 kW | 0 kW | 0 kW |
+        
+        **Renewable Coverage:**
+        (Solar + Wind) / Demand ≈ 50%
+        → Meaningful RL optimization possible!
+    end note
+}
+
+csv1 --> pb
+csv2 --> ps
+csv3 --> pw
+
+pb --> npy1
+ps --> npy2
+pw --> npy3
+
+all --> pb
+all --> ps
+all --> pw
+
+processed --> stats
+
+@enduml

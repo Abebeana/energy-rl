@@ -1,0 +1,81 @@
+@startuml Full_Pipeline
+
+title Complete Pipeline - main.py Flow
+footer RL Energy Management with PPO+LSTM
+
+skinparam backgroundColor white
+skinparam defaultFontSize 11
+
+|main.py|
+start
+
+:config_info();
+note right: Print directory paths
+
+|Data|
+:data_info();
+note right
+    Load raw CSV files:
+    • building_energy_data_extended.csv
+    • solar_uae.csv (500kW)
+    • wind_uae.csv (500kW)
+    Process to NPY arrays
+end note
+
+|Environment|
+:envs_info();
+note right
+    Create BuildingEnergyEnv
+    • 48-hour episodes
+    • Battery: 500kWh, 200kW
+    • Actions: charge/idle/discharge
+    Run quick test
+end note
+
+|Training|
+:training_info();
+note right
+    **PPO + LSTM Training**
+    ────────────────────
+    LSTM: 128 units
+    FC: [256, 256, 128]
+    Batch: 480 steps
+    Epochs: 10
+    ────────────────────
+    100 iterations
+    ~5-10 minutes
+    Saves checkpoints
+end note
+
+|Evaluation|
+:evaluation_info();
+note right
+    **LSTM-Aware Evaluation**
+    ────────────────────────
+    Uses env_runner.sample()
+    (handles LSTM state)
+    ────────────────────────
+    10 test episodes
+    Compare vs baselines
+    ~54% grid reduction
+end note
+
+|Visualization|
+:visualization_info();
+note right
+    Generate plots:
+    • episode_metrics.png
+      (demand, solar, wind, SOC)
+    • grid_reduction.png
+      (performance analysis)
+end note
+
+|main.py|
+:ALL DONE!;
+note right
+    Results in figures/
+    Model in checkpoints/
+end note
+stop
+
+@enduml

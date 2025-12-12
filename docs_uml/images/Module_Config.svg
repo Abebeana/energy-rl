@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1476px" preserveAspectRatio="none" style="width:453px;height:1476px;" version="1.1" viewBox="0 0 453 1476" width="453px" zoomAndPan="magnify"><defs><filter height="300%" id="f6zfs7ndfafdb" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="230" x="126.5" y="11.2559">Config Module - Centralized Configuration</text><!--MD5=[4e517f0a192cb69adc76dace40afdce1]
+cluster config/config.py--><polygon fill="#ADD8E6" filter="url(#f6zfs7ndfafdb)" points="22,37.7988,118,37.7988,125,57.5977,431,57.5977,431,1145.7988,22,1145.7988,22,37.7988" style="stroke: #000000; stroke-width: 1.5;"/><line style="stroke: #000000; stroke-width: 1.5;" x1="22" x2="125" y1="57.5977" y2="57.5977"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="90" x="26" y="51.0547">config/config.py</text><!--MD5=[1515f4b36c61b1a088f1865e0f5f4797]
+cluster dirs--><rect fill="#ADD8E6" filter="url(#f6zfs7ndfafdb)" height="350" style="stroke: #000000; stroke-width: 1.5;" width="345" x="54" y="85.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="111" x="171" y="99.0547">Directory Structure</text><!--MD5=[22e39c158ccd515e083392dc1f6fdf64]
+cluster files--><rect fill="#ADD8E6" filter="url(#f6zfs7ndfafdb)" height="240" style="stroke: #000000; stroke-width: 1.5;" width="295" x="54" y="475.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="57" x="173" y="489.0547">Data Files</text><!--MD5=[f25992b26efc48340f408ebfd15cb051]
+cluster consts--><rect fill="#ADD8E6" filter="url(#f6zfs7ndfafdb)" height="147" style="stroke: #000000; stroke-width: 1.5;" width="323" x="54" y="755.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="59" x="186" y="769.0547">Constants</text><!--MD5=[2f2cbd3498a545cb0ca99bbac11f9ce6]
+cluster exports--><rect fill="#ADD8E6" filter="url(#f6zfs7ndfafdb)" height="171" style="stroke: #000000; stroke-width: 1.5;" width="261" x="54" y="942.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="45" x="162" y="956.0547">Exports</text><!--MD5=[56afc104c3b17b95c83f0d88f842558f]
+cluster usage--><rect fill="#90EE90" filter="url(#f6zfs7ndfafdb)" height="240" style="stroke: #000000; stroke-width: 1.5;" width="387" x="54" y="1177.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="82" x="206.5" y="1191.0547">Import Pattern</text><path d="M97.5,125.7988 L97.5,411.7754 L374.5,411.7754 L374.5,135.7988 L364.5,125.7988 L97.5,125.7988 " fill="#FBFB77" filter="url(#f6zfs7ndfafdb)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M364.5,125.7988 L364.5,135.7988 L374.5,135.7988 L364.5,125.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="256" x="103.5" y="142.0547">BASE_DIR = /home/.../rl_energy_management/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="8" x="103.5" y="155.8535">│</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="49" x="103.5" y="169.6523">├── src/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="176" x="103.5" y="183.4512">│   ├── config/     ← this module</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="178" x="103.5" y="197.25">│   ├── data/       ← data loading</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="199" x="103.5" y="211.0488">│   ├── envs/       ← RL environment</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="184" x="103.5" y="224.8477">│   ├── training/   ← PPO training</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="196" x="103.5" y="238.6465">│   ├── evaluation/ ← policy testing</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="176" x="103.5" y="252.4453">│   └── visualization/ ← plotting</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="8" x="103.5" y="266.2441">│</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="57" x="103.5" y="280.043">├── data/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="180" x="103.5" y="293.8418">│   ├── raw/        ← source CSVs</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="190" x="103.5" y="307.6406">│   ├── processed/  ← NPY arrays</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="118" x="103.5" y="321.4395">│   └── intermediate/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="8" x="103.5" y="335.2383">│</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="206" x="103.5" y="349.0371">├── checkpoints/    ← trained models</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="8" x="103.5" y="362.8359">│</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="172" x="103.5" y="376.6348">├── figures/        ← output plots</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="8" x="103.5" y="390.4336">│</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="188" x="103.5" y="404.2324">└── docs/           ← documentation</text><path d="M97.5,515.7988 L97.5,691.3848 L324.5,691.3848 L324.5,525.7988 L314.5,515.7988 L97.5,515.7988 " fill="#FBFB77" filter="url(#f6zfs7ndfafdb)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M314.5,515.7988 L314.5,525.7988 L324.5,525.7988 L314.5,515.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="65" x="103.5" y="532.0547">Raw (CSV):</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="206" x="103.5" y="545.8535">• building_energy_data_extended.csv</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="180" x="103.5" y="559.6523">• solar_uae.csv (500kW capacity)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="179" x="103.5" y="573.4512">• wind_uae.csv (500kW capacity)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="106.5" y="587.25"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="102" x="103.5" y="601.0488">Processed (NPY):</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="126" x="103.5" y="614.8477">• building_demand.npy</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="123" x="103.5" y="628.6465">• solar_generation.npy</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="122" x="103.5" y="642.4453">• wind_generation.npy</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="106.5" y="656.2441"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="42" x="103.5" y="670.043">Output:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="99" x="103.5" y="683.8418">• eval_metrics.npy</text><path d="M97.5,795.7988 L97.5,878.793 L352.5,878.793 L352.5,805.7988 L342.5,795.7988 L97.5,795.7988 " fill="#FBFB77" filter="url(#f6zfs7ndfafdb)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M342.5,795.7988 L342.5,805.7988 L352.5,805.7988 L342.5,795.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="52" x="106.5" y="814.0547">Constant</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="32" x="228.5" y="814.0547">Value</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="23" x="271.5" y="814.0547">Use</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="103.5" y="827.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="107.5" y="827.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="225.5" y="827.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="8" x="229.5" y="827.8535">--</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="268.5" y="827.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="76" x="106.5" y="841.6523">BUILDING_ID</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="37" x="228.5" y="841.6523">"B002"</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="54" x="271.5" y="841.6523">Filter data</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="108" x="106.5" y="855.4512">HOURS_PER_DAY</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="14" x="228.5" y="855.4512">24</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="52" x="271.5" y="855.4512">Time calc</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="116" x="106.5" y="869.25">HOURS_PER_YEAR</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="28" x="228.5" y="869.25">8784</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="63" x="271.5" y="869.25">Data length</text><line style="stroke: #000000; stroke-width: 1.0;" x1="103.5" x2="337.5" y1="802.7988" y2="802.7988"/><line style="stroke: #000000; stroke-width: 1.0;" x1="103.5" x2="337.5" y1="816.5977" y2="816.5977"/><line style="stroke: #000000; stroke-width: 1.0;" x1="103.5" x2="337.5" y1="830.3965" y2="830.3965"/><line style="stroke: #000000; stroke-width: 1.0;" x1="103.5" x2="337.5" y1="844.1953" y2="844.1953"/><line style="stroke: #000000; stroke-width: 1.0;" x1="103.5" x2="337.5" y1="857.9941" y2="857.9941"/><line style="stroke: #000000; stroke-width: 1.0;" x1="103.5" x2="337.5" y1="871.793" y2="871.793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="103.5" x2="103.5" y1="802.7988" y2="871.793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="225.5" x2="225.5" y1="802.7988" y2="871.793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="268.5" x2="268.5" y1="802.7988" y2="871.793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="337.5" x2="337.5" y1="802.7988" y2="871.793"/><path d="M97,982.7988 L97,1089.3906 L291,1089.3906 L291,992.7988 L281,982.7988 L97,982.7988 " fill="#FBFB77" filter="url(#f6zfs7ndfafdb)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M281,982.7988 L281,992.7988 L291,992.7988 L281,982.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="68" x="103" y="999.0547">Exported via</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="16" x="174" y="999.0547">init</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="19" x="190" y="999.0547">.py:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="133" x="103" y="1012.8535">• BASE_DIR, DATA_DIR</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="173" x="103" y="1026.6523">• RAW_DIR, PROCESSED_DIR</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="122" x="103" y="1040.4512">• CHECKPOINTS_DIR</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="88" x="103" y="1054.25">• FIGURES_DIR</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="81" x="103" y="1068.0488">• CONFIG_DIR</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="73" x="103" y="1081.8477">• All file paths</text><path d="M97,1217.7988 L97,1393.3848 L417,1393.3848 L417,1227.7988 L407,1217.7988 L97,1217.7988 " fill="#FBFB77" filter="url(#f6zfs7ndfafdb)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M407,1217.7988 L407,1227.7988 L417,1227.7988 L407,1217.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="10" x="103" y="1234.0547">1.</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="80" x="116" y="1234.0547">In any module:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="123" x="103" y="1247.8535">from src.config import (</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="63" x="115" y="1261.6523">DATA_DIR,</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="118" x="115" y="1275.4512">CHECKPOINTS_DIR,</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="84" x="115" y="1289.25">FIGURES_DIR,</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="175" x="115" y="1303.0488">PROCESSED_BUILDING_NPY,</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="9" x="115" y="1316.8477">...</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="4" x="103" y="1330.6465">)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="106" y="1344.4453"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="10" x="103" y="1358.2441">2.</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="122" x="116" y="1358.2441">Paths are Path objects</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="10" x="103" y="1372.043">3.</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="112" x="116" y="1372.043">Can use / for joining:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="299" x="103" y="1385.8418">model_path = CHECKPOINTS_DIR / "checkpoint_final"</text><!--MD5=[686554ad0528062d6a254c7ed60dc93e]
+link dirs to files--><!--MD5=[dc66b8702115f03531998337e093444d]
+link files to consts--><!--MD5=[1781bf504b30442e26b909807cc20670]
+link consts to exports--><!--MD5=[bfec1d79ce9cca1d7bfa0f40cda73160]
+link exports to usage--><path d="M62,1114.0953 C62,1115.0361 62,1115.9815 62,1116.9314 C62,1118.831 62,1120.7482 62,1122.681 C62,1138.143 62,1154.6016 62,1171.0601 C62,1173.1174 62,1175.1747 62,1177.23 " fill="none" id="exports-&gt;usage" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="62,1177.23,66,1168.23,62,1172.23,58,1168.23,62,1177.23" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#888888" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="196" x="143.5" y="1463.0547">All paths and constants in one place</text><!--MD5=[902bd3d810ab0f6170c1aabd903f660e]
+@startuml Module_Config
+
+title Config Module - Centralized Configuration
+footer All paths and constants in one place
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+package "config/config.py" #LightBlue {
+    
+    rectangle "**Directory Structure**" as dirs {
+        note as n1
+            BASE_DIR = /home/.../rl_energy_management/
+            │
+            ├── src/
+            │   ├── config/     ← this module
+            │   ├── data/       ← data loading
+            │   ├── envs/       ← RL environment
+            │   ├── training/   ← PPO training
+            │   ├── evaluation/ ← policy testing
+            │   └── visualization/ ← plotting
+            │
+            ├── data/
+            │   ├── raw/        ← source CSVs
+            │   ├── processed/  ← NPY arrays
+            │   └── intermediate/
+            │
+            ├── checkpoints/    ← trained models
+            │
+            ├── figures/        ← output plots
+            │
+            └── docs/           ← documentation
+        end note
+    }
+    
+    rectangle "**Data Files**" as files {
+        note as n2
+            **Raw (CSV):**
+            • building_energy_data_extended.csv
+            • solar_uae.csv (500kW capacity)
+            • wind_uae.csv (500kW capacity)
+            
+            **Processed (NPY):**
+            • building_demand.npy
+            • solar_generation.npy
+            • wind_generation.npy
+            
+            **Output:**
+            • eval_metrics.npy
+        end note
+    }
+    
+    rectangle "**Constants**" as consts {
+        note as n3
+            | Constant | Value | Use |
+            |- - - - - - - - - -|- - - - - - -|- - - - -|
+            | BUILDING_ID | "B002" | Filter data |
+            | HOURS_PER_DAY | 24 | Time calc |
+            | HOURS_PER_YEAR | 8784 | Data length |
+        end note
+    }
+    
+    rectangle "**Exports**" as exports {
+        note as n4
+            Exported via __init__.py:
+            • BASE_DIR, DATA_DIR
+            • RAW_DIR, PROCESSED_DIR
+            • CHECKPOINTS_DIR
+            • FIGURES_DIR
+            • CONFIG_DIR
+            • All file paths
+        end note
+    }
+}
+
+rectangle "**Import Pattern**" as usage #LightGreen {
+    note as n5
+        # In any module:
+        from src.config import (
+            DATA_DIR,
+            CHECKPOINTS_DIR,
+            FIGURES_DIR,
+            PROCESSED_BUILDING_NPY,
+            ...
+        )
+        
+        # Paths are Path objects
+        # Can use / for joining:
+        model_path = CHECKPOINTS_DIR / "checkpoint_final"
+    end note
+}
+
+dirs -[hidden]-> files
+files -[hidden]-> consts
+consts -[hidden]-> exports
+exports - -> usage
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.9+10-Ubuntu-124.04
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

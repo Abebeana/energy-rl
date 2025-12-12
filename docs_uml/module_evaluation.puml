@@ -1,0 +1,113 @@
+@startuml Module_Evaluation
+
+title Evaluation Module - LSTM-Aware Policy Testing
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**evaluate_policy.py**" as eval #Plum {
+    
+    rectangle "**load_trained_model()**" as load {
+        note as n1
+            1. Initialize Ray
+            2. Register environment
+            3. PPO.from_checkpoint()
+            4. Returns algo with LSTM RLModule
+            
+            Uses New API Stack:
+            • SingleAgentEnvRunner
+            • RLModule with LSTM state
+        end note
+    }
+    
+    rectangle "**evaluate_episode()**" as ep {
+        note as n2
+            **LSTM-Aware Inference:**
+            
+            Uses env_runner.sample()
+            (handles LSTM hidden state
+            automatically!)
+            
+            Why not manual forward pass?
+            → LSTM needs state_in dict
+            → Complex tensor handling
+            → env_runner does it right
+            
+            Extracts from episode:
+            • observations
+            • rewards
+            • actions
+        end note
+    }
+    
+    rectangle "**evaluate_policy()**" as policy {
+        note as n3
+            Run 10 complete episodes
+            (48 steps each)
+            
+            Calculate:
+            • Mean reward: ~-22 ± 8
+            • Min/Max reward
+            • **Grid reduction: ~54%**
+            
+            Save metrics to:
+            figures/eval_metrics.npy
+        end note
+    }
+    
+    rectangle "**compare_with_baseline()**" as baseline {
+        note as n4
+            Compare trained agent vs:
+            
+            | Policy | Mean Return |
+            |--------|-------------|
+            | LSTM Agent | -22 |
+            | Random | -28 |
+            | Idle | -16 |
+            
+            Agent beats random!
+            (Idle can be competitive
+            when renewables high)
+        end note
+    }
+}
+
+rectangle "**Metrics Reconstructed**" as metrics #LightGreen {
+    note as n5
+        From Episode Observations:
+        ┌──────────────────────────────┐
+        │ rewards[] - from episode     │
+        │ soc[] - obs[:,4]             │
+        │ demand[] - obs[:,1] × 500    │
+        │ solar[] - obs[:,2] × 500     │
+        │ wind[] - obs[:,3] × 500      │
+        │ grid[] - estimated           │
+        │ actions[] - from episode     │
+        │ battery_power[] - estimated  │
+        └──────────────────────────────┘
+        
+        Saved for visualization
+    end note
+}
+
+rectangle "**LSTM State Flow**" as lstm_flow #LightBlue {
+    note as n6
+        During env_runner.sample():
+        
+        Step 1: h₀,c₀ = zeros
+        Step 2: h₁,c₁ = LSTM(obs₁, h₀,c₀)
+        Step 3: h₂,c₂ = LSTM(obs₂, h₁,c₁)
+        ...
+        Step 48: h₄₇,c₄₇ → final action
+        
+        State managed internally!
+    end note
+}
+
+load --> ep : loads model
+ep --> policy : runs episodes
+policy --> baseline : compares
+policy --> metrics : saves
+ep --> lstm_flow : uses
+
+@enduml

@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1577px" preserveAspectRatio="none" style="width:1250px;height:1577px;" version="1.1" viewBox="0 0 1250 1577" width="1250px" zoomAndPan="magnify"><defs><filter height="300%" id="f1ctig8xo2gzxh" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="2.0"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="4.0" dy="4.0" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="309" x="486" y="11.2559">Training Module - PPO + LSTM with RLlib New API Stack</text><!--MD5=[8dc5dbf6c490c052b352b3f224987523]
+cluster training--><rect fill="#F08080" filter="url(#f1ctig8xo2gzxh)" height="1521" style="stroke: #000000; stroke-width: 1.5;" width="446" x="30" y="45.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="71" x="217.5" y="59.0547">train_ppo.py</text><!--MD5=[e92695ead8133017655b4ae69b0dd264]
+cluster nn--><rect fill="#F08080" filter="url(#f1ctig8xo2gzxh)" height="405" style="stroke: #000000; stroke-width: 1.5;" width="358" x="70" y="101.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="164" x="167" y="115.0547">Neural Network Architecture</text><!--MD5=[63af1141c45efabb84de0cea9dfeed65]
+cluster hyper--><rect fill="#F08080" filter="url(#f1ctig8xo2gzxh)" height="202" style="stroke: #000000; stroke-width: 1.5;" width="309" x="70" y="802.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="130" x="159.5" y="816.0547">PPO Hyperparameters</text><!--MD5=[ad1ec952d7eb958e674c273a9deee6c0]
+cluster lstm_cfg--><rect fill="#F08080" filter="url(#f1ctig8xo2gzxh)" height="184" style="stroke: #000000; stroke-width: 1.5;" width="281" x="70" y="569.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="82" x="169.5" y="583.0547">LSTM Settings</text><!--MD5=[596f25d8be2021c52a6d76ccaf591e6b]
+cluster batch--><rect fill="#F08080" filter="url(#f1ctig8xo2gzxh)" height="226" style="stroke: #000000; stroke-width: 1.5;" width="249" x="70" y="1053.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="152.5" y="1067.0547">Batch Settings</text><!--MD5=[d488920694292103d4ceb8c6110bf2d3]
+cluster output--><rect fill="#F08080" filter="url(#f1ctig8xo2gzxh)" height="198" style="stroke: #000000; stroke-width: 1.5;" width="225" x="70" y="1328.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="38" x="163.5" y="1342.0547">Output</text><!--MD5=[635ec781c10733837b3028b363ad4c7d]
+cluster rllib--><rect fill="#ADD8E6" filter="url(#f1ctig8xo2gzxh)" height="326" style="stroke: #000000; stroke-width: 1.5;" width="723" x="516" y="619.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="116" x="819.5" y="633.0547">RLlib New API Stack</text><path d="M113.5,141.7988 L113.5,482.9707 L404.5,482.9707 L404.5,151.7988 L394.5,141.7988 L113.5,141.7988 " fill="#FBFB77" filter="url(#f1ctig8xo2gzxh)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M394.5,141.7988 L394.5,151.7988 L404.5,151.7988 L394.5,141.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="72" x="119.5" y="158.0547">LSTM Layer:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="270" x="119.5" y="171.8535">┌────────────────────────────┐</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="136" x="119.5" y="185.6523">│  Input: 6 features         │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="103" x="119.5" y="199.4512">│          ↓                 │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="145" x="119.5" y="213.25">│  LSTM(128 units)           │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="153" x="119.5" y="227.0488">│  max_seq_len = 48          │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="103" x="119.5" y="240.8477">│          ↓                 │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="147" x="119.5" y="254.6465">│  Hidden state (128)        │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="270" x="119.5" y="268.4453">└────────────────────────────┘</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="122.5" y="282.2441"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="82" x="119.5" y="296.043">Actor (Policy):</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="270" x="119.5" y="309.8418">┌────────────────────────────┐</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="151" x="119.5" y="323.6406">│  Dense(256) + tanh         │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="103" x="119.5" y="337.4395">│          ↓                 │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="151" x="119.5" y="351.2383">│  Dense(256) + tanh         │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="103" x="119.5" y="365.0371">│          ↓                 │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="151" x="119.5" y="378.8359">│  Dense(128) + tanh         │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="103" x="119.5" y="392.6348">│          ↓                 │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="148" x="119.5" y="406.4336">│  Output: 3 action logits   │</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="270" x="119.5" y="420.2324">└────────────────────────────┘</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="122.5" y="434.0313"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="78" x="119.5" y="447.8301">Critic (Value):</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="159" x="119.5" y="461.6289">Same FC structure → 1 value</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="138" x="119.5" y="475.4277">(vf_share_layers = False)</text><path d="M113.5,842.7988 L113.5,980.9883 L354.5,980.9883 L354.5,852.7988 L344.5,842.7988 L113.5,842.7988 " fill="#FBFB77" filter="url(#f1ctig8xo2gzxh)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M344.5,842.7988 L344.5,852.7988 L354.5,852.7988 L344.5,842.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="61" x="122.5" y="861.0547">Parameter</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="32" x="202.5" y="861.0547">Value</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="48" x="240.5" y="861.0547">Purpose</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="119.5" y="874.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="123.5" y="874.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="4" x="127.5" y="874.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="199.5" y="874.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="8" x="203.5" y="874.8535">--</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" text-decoration="line-through" textLength="4" x="237.5" y="874.8535">-</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="16" x="241.5" y="874.8535">----</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="7" x="122.5" y="888.6523">lr</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="25" x="202.5" y="888.6523">3e-4</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="73" x="240.5" y="888.6523">Learning rate</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="41" x="122.5" y="902.4512">gamma</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="24" x="202.5" y="902.4512">0.99</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="81" x="240.5" y="902.4512">Discount factor</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="41" x="122.5" y="916.25">lambda</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="24" x="202.5" y="916.25">0.95</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="84" x="240.5" y="916.25">GAE parameter</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="122.5" y="930.0488">clip_param</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="17" x="202.5" y="930.0488">0.2</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="82" x="240.5" y="930.0488">PPO clip range</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="74" x="122.5" y="943.8477">entropy_coeff</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="24" x="202.5" y="943.8477">0.01</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="62" x="240.5" y="943.8477">Exploration</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="71" x="122.5" y="957.6465">vf_loss_coeff</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="17" x="202.5" y="957.6465">0.5</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="96" x="240.5" y="957.6465">Value loss weight</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="51" x="122.5" y="971.4453">grad_clip</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="17" x="202.5" y="971.4453">0.5</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="93" x="240.5" y="971.4453">Gradient clipping</text><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="849.7988" y2="849.7988"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="863.5977" y2="863.5977"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="877.3965" y2="877.3965"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="891.1953" y2="891.1953"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="904.9941" y2="904.9941"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="918.793" y2="918.793"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="932.5918" y2="932.5918"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="946.3906" y2="946.3906"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="960.1895" y2="960.1895"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="339.5" y1="973.9883" y2="973.9883"/><line style="stroke: #000000; stroke-width: 1.0;" x1="119.5" x2="119.5" y1="849.7988" y2="973.9883"/><line style="stroke: #000000; stroke-width: 1.0;" x1="199.5" x2="199.5" y1="849.7988" y2="973.9883"/><line style="stroke: #000000; stroke-width: 1.0;" x1="237.5" x2="237.5" y1="849.7988" y2="973.9883"/><line style="stroke: #000000; stroke-width: 1.0;" x1="339.5" x2="339.5" y1="849.7988" y2="973.9883"/><path d="M113,609.7988 L113,730.1895 L327,730.1895 L327,619.7988 L317,609.7988 L113,609.7988 " fill="#FBFB77" filter="url(#f1ctig8xo2gzxh)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M317,609.7988 L317,619.7988 L327,619.7988 L317,609.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="87" x="119" y="626.0547">use_lstm = True</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="111" x="119" y="639.8535">lstm_cell_size = 128</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="193" x="119" y="653.6523">max_seq_len = 48 (episode length)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="122" y="667.4512"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="67" x="119" y="681.25">Why LSTM?</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="143" x="119" y="695.0488">• Learns temporal patterns</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="189" x="119" y="708.8477">• Remembers solar/demand cycles</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="170" x="119" y="722.6465">• Plans across 48-hour episode</text><path d="M113,1093.7988 L113,1255.5859 L295,1255.5859 L295,1103.7988 L285,1093.7988 L113,1093.7988 " fill="#FBFB77" filter="url(#f1ctig8xo2gzxh)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M285,1093.7988 L285,1103.7988 L295,1103.7988 L285,1093.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="156" x="119" y="1110.0547">train_batch_size = 480 steps</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="134" x="119" y="1123.8535">(10 episodes × 48 steps)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="122" y="1137.6523"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="141" x="119" y="1151.4512">minibatch_size = 48 steps</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="139" x="119" y="1165.25">(1 episode per minibatch)</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="122" y="1179.0488"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="98" x="119" y="1192.8477">num_epochs = 10</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="115" x="119" y="1206.6465">num_iterations = 100</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="122" y="1220.4453"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="161" x="119" y="1234.2441">Training window: first 15 days</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="103" x="119" y="1248.043">(360 hours of data)</text><path d="M113.5,1368.7988 L113.5,1502.9883 L270.5,1502.9883 L270.5,1378.7988 L260.5,1368.7988 L113.5,1368.7988 " fill="#FBFB77" filter="url(#f1ctig8xo2gzxh)" style="stroke: #A80036; stroke-width: 1.0;"/><path d="M260.5,1368.7988 L260.5,1378.7988 L270.5,1378.7988 L260.5,1368.7988 " fill="#FBFB77" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="121" x="119.5" y="1385.0547">Saves to checkpoints/:</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="90" x="119.5" y="1398.8535">• checkpoint_20/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="90" x="119.5" y="1412.6523">• checkpoint_40/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="90" x="119.5" y="1426.4512">• checkpoint_60/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="90" x="119.5" y="1440.25">• checkpoint_80/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="99" x="119.5" y="1454.0488">• checkpoint_final/</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="0" x="122.5" y="1467.8477"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="117" x="119.5" y="1481.6465">Best return: -18 to -22</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="136" x="119.5" y="1495.4453">(~54-62% grid reduction)</text><!--MD5=[6a88aea038141ee488e61f39bf1ca119]
+entity cfg--><rect fill="#FEFECE" filter="url(#f1ctig8xo2gzxh)" height="19.7988" style="stroke: #000000; stroke-width: 1.5;" width="89" x="559.5" y="659.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="69" x="569.5" y="674.0547">PPOConfig()</text><!--MD5=[292e5a3114c0f5c68837ca2833dd9f72]
+entity api1--><rect fill="#FEFECE" filter="url(#f1ctig8xo2gzxh)" height="19.7988" style="stroke: #000000; stroke-width: 1.5;" width="226" x="684" y="659.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="206" x="694" y="674.0547">enable_rl_module_and_learner=True</text><!--MD5=[7175c50600189eb8393c594a0a1e321a]
+entity api2--><rect fill="#FEFECE" filter="url(#f1ctig8xo2gzxh)" height="19.7988" style="stroke: #000000; stroke-width: 1.5;" width="269" x="945.5" y="659.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="249" x="955.5" y="674.0547">enable_env_runner_and_connector_v2=True</text><!--MD5=[11fa01443fe50a6a26e5f9d4ef816fb0]
+entity build--><rect fill="#FEFECE" filter="url(#f1ctig8xo2gzxh)" height="19.7988" style="stroke: #000000; stroke-width: 1.5;" width="91" x="560.5" y="901.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="71" x="570.5" y="916.0547">config.build()</text><!--MD5=[470c5577a60716779bf5ed07d0a95109]
+entity train--><rect fill="#FEFECE" filter="url(#f1ctig8xo2gzxh)" height="19.7988" style="stroke: #000000; stroke-width: 1.5;" width="79" x="686.5" y="901.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="59" x="696.5" y="916.0547">algo.train()</text><!--MD5=[2935e10667aef0675bf227d465d6e5f6]
+entity save--><rect fill="#FEFECE" filter="url(#f1ctig8xo2gzxh)" height="19.7988" style="stroke: #000000; stroke-width: 1.5;" width="129" x="800.5" y="901.7988"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="109" x="810.5" y="916.0547">algo.save_to_path()</text><!--MD5=[c00c23667cab446396e0292f166f8083]
+link nn to lstm_cfg--><!--MD5=[f3abc555e202f48981037d28d394d24a]
+link lstm_cfg to hyper--><!--MD5=[c65d73a9fcadc1e8f163ac725029e532]
+link hyper to batch--><!--MD5=[65cb129e0d70f7c1532ab1fcf5d9b849]
+link batch to output--><!--MD5=[3254ecf9ae48ca4662df97e73be1bb84]
+link training to rllib--><path d="M476.0369,364.3309 C476.3498,366.3174 476.6696,368.3479 476.9959,370.4198 C482.2175,403.5701 489.1088,447.3176 496,491.0638 C502.8913,534.8101 509.7825,578.5551 515.0041,611.7004 C515.3304,613.772 515.6502,615.8021 515.9631,617.7883 C516.0414,618.2849 516.1191,618.7787 516.1965,619.2697 " fill="none" id="training-&gt;rllib" style="stroke: #A80036; stroke-width: 1.0;"/><polygon fill="#A80036" points="516.1965,619.2697,518.7472,609.7569,515.4184,614.3306,510.8447,611.0018,516.1965,619.2697" style="stroke: #A80036; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="26" x="505" y="543.0547">uses</text><!--MD5=[bb8a1301d03cf658fd3dcbe2b97942b2]
+link cfg to api1--><!--MD5=[411b11c161d91bd483565c4502b06b78]
+link api1 to api2--><!--MD5=[2b514364fcfda718f2a330bcbfc7eaa3]
+link cfg to build--><!--MD5=[b331462cb8a0acf51d9e80a35e5cfa89]
+link build to train--><!--MD5=[b1c0918769dec2e7b78989daabe1add2]
+link train to save--><!--MD5=[e7aed2966cb582193fa2da23b806f419]
+@startuml Module_Training
+
+title Training Module - PPO + LSTM with RLlib New API Stack
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**train_ppo.py**" as training #LightCoral {
+    
+    rectangle "**Neural Network Architecture**" as nn {
+        note as n1
+            **LSTM Layer:**
+            ┌────────────────────────────┐
+            │  Input: 6 features         │
+            │          ↓                 │
+            │  LSTM(128 units)           │
+            │  max_seq_len = 48          │
+            │          ↓                 │
+            │  Hidden state (128)        │
+            └────────────────────────────┘
+            
+            **Actor (Policy):**
+            ┌────────────────────────────┐
+            │  Dense(256) + tanh         │
+            │          ↓                 │
+            │  Dense(256) + tanh         │
+            │          ↓                 │
+            │  Dense(128) + tanh         │
+            │          ↓                 │
+            │  Output: 3 action logits   │
+            └────────────────────────────┘
+            
+            **Critic (Value):**
+            Same FC structure → 1 value
+            (vf_share_layers = False)
+        end note
+    }
+    
+    rectangle "**PPO Hyperparameters**" as hyper {
+        note as n2
+            | Parameter | Value | Purpose |
+            |- - - - - - - - - - -|- - - - - - -|- - - - - - - - -|
+            | lr | 3e-4 | Learning rate |
+            | gamma | 0.99 | Discount factor |
+            | lambda | 0.95 | GAE parameter |
+            | clip_param | 0.2 | PPO clip range |
+            | entropy_coeff | 0.01 | Exploration |
+            | vf_loss_coeff | 0.5 | Value loss weight |
+            | grad_clip | 0.5 | Gradient clipping |
+        end note
+    }
+    
+    rectangle "**LSTM Settings**" as lstm_cfg {
+        note as n_lstm
+            use_lstm = True
+            lstm_cell_size = 128
+            max_seq_len = 48 (episode length)
+            
+            **Why LSTM?**
+            • Learns temporal patterns
+            • Remembers solar/demand cycles
+            • Plans across 48-hour episode
+        end note
+    }
+    
+    rectangle "**Batch Settings**" as batch {
+        note as n3
+            train_batch_size = 480 steps
+            (10 episodes × 48 steps)
+            
+            minibatch_size = 48 steps
+            (1 episode per minibatch)
+            
+            num_epochs = 10
+            num_iterations = 100
+            
+            Training window: first 15 days
+            (360 hours of data)
+        end note
+    }
+    
+    rectangle "**Output**" as output {
+        note as n4
+            Saves to checkpoints/:
+            • checkpoint_20/
+            • checkpoint_40/
+            • checkpoint_60/
+            • checkpoint_80/
+            • checkpoint_final/
+            
+            Best return: ~-18 to -22
+            (~54-62% grid reduction)
+        end note
+    }
+}
+
+rectangle "**RLlib New API Stack**" as rllib #LightBlue {
+    card "PPOConfig()" as cfg
+    card "enable_rl_module_and_learner=True" as api1
+    card "enable_env_runner_and_connector_v2=True" as api2
+    card "config.build()" as build
+    card "algo.train()" as train
+    card "algo.save_to_path()" as save
+}
+
+nn -[hidden]-> lstm_cfg
+lstm_cfg -[hidden]-> hyper
+hyper -[hidden]-> batch
+batch -[hidden]-> output
+
+training - -> rllib : uses
+
+@enduml
+
+PlantUML version 1.2020.02(Sun Mar 01 14:22:07 GST 2020)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 21.0.9+10-Ubuntu-124.04
+Operating System: Linux
+Default Encoding: UTF-8
+Language: en
+Country: US
+--></g></svg>

@@ -1,0 +1,113 @@
+@startuml Module_Training
+
+title Training Module - PPO + LSTM with RLlib New API Stack
+
+skinparam backgroundColor white
+skinparam defaultFontSize 12
+
+rectangle "**train_ppo.py**" as training #LightCoral {
+    
+    rectangle "**Neural Network Architecture**" as nn {
+        note as n1
+            **LSTM Layer:**
+            ┌────────────────────────────┐
+            │  Input: 6 features         │
+            │          ↓                 │
+            │  LSTM(128 units)           │
+            │  max_seq_len = 48          │
+            │          ↓                 │
+            │  Hidden state (128)        │
+            └────────────────────────────┘
+            
+            **Actor (Policy):**
+            ┌────────────────────────────┐
+            │  Dense(256) + tanh         │
+            │          ↓                 │
+            │  Dense(256) + tanh         │
+            │          ↓                 │
+            │  Dense(128) + tanh         │
+            │          ↓                 │
+            │  Output: 3 action logits   │
+            └────────────────────────────┘
+            
+            **Critic (Value):**
+            Same FC structure → 1 value
+            (vf_share_layers = False)
+        end note
+    }
+    
+    rectangle "**PPO Hyperparameters**" as hyper {
+        note as n2
+            | Parameter | Value | Purpose |
+            |-----------|-------|---------|
+            | lr | 3e-4 | Learning rate |
+            | gamma | 0.99 | Discount factor |
+            | lambda | 0.95 | GAE parameter |
+            | clip_param | 0.2 | PPO clip range |
+            | entropy_coeff | 0.01 | Exploration |
+            | vf_loss_coeff | 0.5 | Value loss weight |
+            | grad_clip | 0.5 | Gradient clipping |
+        end note
+    }
+    
+    rectangle "**LSTM Settings**" as lstm_cfg {
+        note as n_lstm
+            use_lstm = True
+            lstm_cell_size = 128
+            max_seq_len = 48 (episode length)
+            
+            **Why LSTM?**
+            • Learns temporal patterns
+            • Remembers solar/demand cycles
+            • Plans across 48-hour episode
+        end note
+    }
+    
+    rectangle "**Batch Settings**" as batch {
+        note as n3
+            train_batch_size = 480 steps
+            (10 episodes × 48 steps)
+            
+            minibatch_size = 48 steps
+            (1 episode per minibatch)
+            
+            num_epochs = 10
+            num_iterations = 100
+            
+            Training window: first 15 days
+            (360 hours of data)
+        end note
+    }
+    
+    rectangle "**Output**" as output {
+        note as n4
+            Saves to checkpoints/:
+            • checkpoint_20/
+            • checkpoint_40/
+            • checkpoint_60/
+            • checkpoint_80/
+            • checkpoint_final/
+            
+            Best return: ~-18 to -22
+            (~54-62% grid reduction)
+        end note
+    }
+}
+
+rectangle "**RLlib New API Stack**" as rllib #LightBlue {
+    card "PPOConfig()" as cfg
+    card "enable_rl_module_and_learner=True" as api1
+    card "enable_env_runner_and_connector_v2=True" as api2
+    card "config.build()" as build
+    card "algo.train()" as train
+    card "algo.save_to_path()" as save
+}
+
+nn -[hidden]-> lstm_cfg
+lstm_cfg -[hidden]-> hyper
+hyper -[hidden]-> batch
+batch -[hidden]-> output
+
+training --> rllib : uses
+
+@enduml

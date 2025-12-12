@@ -1,0 +1,140 @@
+@startuml Project_Architecture
+
+title RL Energy Management - Project Architecture
+footer PPO with LSTM on RLlib New API Stack
+
+skinparam backgroundColor white
+skinparam packageStyle rectangle
+skinparam defaultFontSize 12
+
+package "src/" as src {
+    
+    package "config/" #LightBlue {
+        class config.py {
+            BASE_DIR
+            DATA_DIR
+            CHECKPOINTS_DIR
+            FIGURES_DIR
+            --
+            File paths and constants
+        }
+    }
+    
+    package "data/" #LightGreen {
+        class data_loader.py {
+            process_building_data()
+            process_solar_data()
+            process_wind_data()
+            process_all_data()
+            --
+            Load CSV → Process → Save NPY
+            Solar/Wind: 500kW capacity
+        }
+    }
+    
+    package "envs/" #LightYellow {
+        class building_energy_env.py {
+            __init__()
+            reset()
+            step(action)
+            _get_observation()
+            --
+            Gymnasium Environment
+            Actions: Charge/Idle/Discharge
+            Battery: 500kWh, 200kW
+            Episode: 48 hours
+            Enhanced reward shaping
+        }
+    }
+    
+    package "training/" #LightCoral {
+        class train_ppo.py {
+            train_ppo()
+            --
+            PPO + LSTM (RLlib New API)
+            LSTM: 128 units
+            FC: [256,256,128]
+            100 iterations
+            Saves checkpoints
+        }
+    }
+    
+    package "evaluation/" #Plum {
+        class evaluate_policy.py {
+            load_trained_model()
+            evaluate_episode()
+            evaluate_policy()
+            compare_with_baseline()
+            --
+            LSTM-aware inference
+            Uses env_runner.sample()
+            Compares vs baselines
+        }
+    }
+    
+    package "visualization/" #PeachPuff {
+        class viz.py {
+            plot_episode_metrics()
+            plot_grid_reduction()
+            visualize()
+            --
+            Episode timeseries
+            Grid reduction analysis
+            Save to figures/
+        }
+    }
+    
+    class main.py {
+        config_info()
+        data_info()
+        envs_info()
+        training_info()
+        evaluation_info()
+        visualization_info()
+        main()
+        --
+        Entry point
+        Runs full pipeline
+    }
+}
+
+package "External" #WhiteSmoke {
+    class "Ray RLlib" as rllib {
+        PPO Algorithm
+        New API Stack
+        SingleAgentEnvRunner
+        RLModule
+    }
+    
+    class "Gymnasium" as gym {
+        Environment API
+        Spaces
+    }
+}
+
+' Internal relationships
+config.py <-- data_loader.py : uses paths
+config.py <-- building_energy_env.py : uses paths
+config.py <-- train_ppo.py : CHECKPOINTS_DIR
+config.py <-- evaluate_policy.py : uses paths
+config.py <-- viz.py : FIGURES_DIR
+
+data_loader.py <-- building_energy_env.py : loads NPY
+building_energy_env.py <-- train_ppo.py : creates env
+building_energy_env.py <-- evaluate_policy.py : creates env
+train_ppo.py <-- evaluate_policy.py : loads checkpoint
+evaluate_policy.py <-- viz.py : uses metrics
+
+main.py --> config.py
+main.py --> data_loader.py
+main.py --> building_energy_env.py
+main.py --> train_ppo.py
+main.py --> evaluate_policy.py
+main.py --> viz.py
+
+' External relationships
+train_ppo.py --> rllib : uses
+evaluate_policy.py --> rllib : uses
+building_energy_env.py --> gym : implements
+
+@enduml
